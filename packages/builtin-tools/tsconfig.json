@@ -1,0 +1,16 @@
+﻿{
+    "extends":  "../../tsconfig.base.json",
+    "compilerOptions":  {
+                            "rootDir":  "src",
+                            "outDir":  "dist",
+                            "jsx":  "react-jsx",
+                            "types":  [
+                                          "node"
+                                      ]
+                        },
+    "include":  [
+                    "src/*.ts",
+                    "src/*.tsx",
+                    "src/tools"
+                ]
+}

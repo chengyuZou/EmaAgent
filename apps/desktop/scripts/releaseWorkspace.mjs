@@ -8,9 +8,9 @@ export function copyReleaseWorkspace(source, destination) {
     cpSync(path.join(source, file), path.join(destination, file), { recursive: true });
   }
   const packageDirectories = new Map();
-  for (const entry of readdirSync(path.join(source, 'src'), { withFileTypes: true })) {
+  for (const entry of readdirSync(path.join(source, 'packages'), { withFileTypes: true })) {
     if (entry.isDirectory()) {
-      const directory = `src/${entry.name}`;
+      const directory = `packages/${entry.name}`;
       const manifest = JSON.parse(readFileSync(path.join(source, directory, 'package.json'), 'utf8'));
       packageDirectories.set(manifest.name, directory);
     }
@@ -40,9 +40,9 @@ export function copyReleaseWorkspace(source, destination) {
 // 外部依赖的嵌套 node_modules 原样保留, 不改变 pnpm 选出的版本.
 export function assembleReleaseApp(workspace, destination) {
   const workspacePackages = new Set();
-  for (const entry of readdirSync(path.join(workspace, 'src'), { withFileTypes: true })) {
+  for (const entry of readdirSync(path.join(workspace, 'packages'), { withFileTypes: true })) {
     if (entry.isDirectory()) {
-      workspacePackages.add(realpathSync(path.join(workspace, 'src', entry.name)));
+      workspacePackages.add(realpathSync(path.join(workspace, 'packages', entry.name)));
     }
   }
   const copy = (source, target) => {

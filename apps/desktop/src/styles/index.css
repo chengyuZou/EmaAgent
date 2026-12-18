@@ -1,6 +1,6 @@
 /* 样式加载顺序: 设计系统层, 业务样式, 第三方样式.
    设计系统样式由 UI 包携带; 分层规则见 styles/README.md. */
-@import '../../../../src/ui/styles/index.css';
+@import '../../../../packages/ui/styles/index.css';
 
 @import './domains/appearance.css';
 @import './domains/wallpaper.css';

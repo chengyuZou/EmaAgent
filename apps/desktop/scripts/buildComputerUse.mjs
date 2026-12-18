@@ -14,7 +14,7 @@ export function buildComputerUse({ release = false, offline = false } = {}) {
   execFileSync('cargo', args, { cwd: project, stdio: 'inherit', windowsHide: true });
   const profile = release ? 'release' : 'debug';
   const source = path.join(project, 'target', profile, 'ema-computer-use.exe');
-  const destination = path.join(repository, 'src/computer-use/bin/ema-computer-use.exe');
+  const destination = path.join(repository, 'packages/computer-use/bin/ema-computer-use.exe');
   mkdirSync(path.dirname(destination), { recursive: true });
   copyFileSync(source, destination);
   return destination;

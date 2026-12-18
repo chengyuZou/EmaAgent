@@ -3,7 +3,7 @@ import { Database } from '@ema-agent/storage';
 import { ModelsDevCatalog, ProviderModels, Providers } from '@ema-agent/providers';
 import { providerHealthRoute } from '../src/routes/providers/health.js';
 
-vi.mock('@ema-agent/llm', async () => import('../../../src/llm/languageModel.js'));
+vi.mock('@ema-agent/llm', async () => import('../../../packages/llm/src/languageModel.js'));
 
 describe('provider probe model selection', () => {
   let database: Database;

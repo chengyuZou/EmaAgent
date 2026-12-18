@@ -49,8 +49,8 @@ test('models render, animate, switch and release resources under the packaged CS
       esbuild: { jsx: 'automatic' },
       resolve: {
         alias: [
-          { find: '@ema-agent/live2d-react', replacement: path.resolve(desktop, '../../src/live2d-react/index.ts') },
-          { find: '@laplace.live/pixijs-live2d', replacement: path.resolve(desktop, '../../src/live2d-react/node_modules/@laplace.live/pixijs-live2d/dist/index.js') },
+          { find: '@ema-agent/live2d-react', replacement: path.resolve(desktop, '../../packages/live2d-react/src/index.ts') },
+          { find: '@laplace.live/pixijs-live2d', replacement: path.resolve(desktop, '../../packages/live2d-react/node_modules/@laplace.live/pixijs-live2d/dist/index.js') },
         ],
       },
       build: {

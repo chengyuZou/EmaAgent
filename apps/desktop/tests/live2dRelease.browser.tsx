@@ -12,7 +12,7 @@ import {
   Live2DStage,
   type Live2DStageHandle,
   type Live2DStageReadyInfo,
-} from '../../../src/live2d-react/index.js';
+} from '../../../packages/live2d-react/src/index.js';
 import { renderLive2dPreview } from '../src/settings/character/live2dPreview.js';
 
 type CubismModel = Live2DModel<CubismInternalModel>;

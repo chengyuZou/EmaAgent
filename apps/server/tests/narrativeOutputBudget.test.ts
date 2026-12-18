@@ -6,7 +6,7 @@ import { SettingsStore } from '@ema-agent/settings';
 import { UsageRecorder } from '@ema-agent/usage';
 import { openNarrative } from '../src/composition/narrative.js';
 
-vi.mock('@ema-agent/llm', async () => import('../../../src/llm/index.js'));
+vi.mock('@ema-agent/llm', async () => import('../../../packages/llm/src/index.js'));
 
 const databases: Database[] = [];
 afterEach(() => {
@@ -22,7 +22,7 @@ it('records the Router and keyword requests from their respective modes with an 
   await profile.migrate();
   await data.migrate();
   narrative.sqlite.exec(readFileSync(
-    new URL('../../../src/storage/migrations/narrative/003_narrativeSchema.sql', import.meta.url),
+    new URL('../../../packages/storage/migrations/narrative/003_narrativeSchema.sql', import.meta.url),
     'utf8',
   ));
   data.sqlite.exec(`

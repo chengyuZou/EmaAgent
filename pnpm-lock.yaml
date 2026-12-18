@@ -45,82 +45,82 @@ importers:
     dependencies:
       '@ema-agent/agent':
         specifier: workspace:*
-        version: link:../../src/agent
+        version: link:../../packages/agent
       '@ema-agent/attachments':
         specifier: workspace:*
-        version: link:../../src/attachments
+        version: link:../../packages/attachments
       '@ema-agent/backup':
         specifier: workspace:*
-        version: link:../../src/backup
+        version: link:../../packages/backup
       '@ema-agent/builtin-tools':
         specifier: workspace:*
-        version: link:../../src/builtin-tools
+        version: link:../../packages/builtin-tools
       '@ema-agent/characters':
         specifier: workspace:*
-        version: link:../../src/characters
+        version: link:../../packages/characters
       '@ema-agent/context':
         specifier: workspace:*
-        version: link:../../src/context
+        version: link:../../packages/context
       '@ema-agent/git':
         specifier: workspace:*
-        version: link:../../src/git
+        version: link:../../packages/git
       '@ema-agent/live2d-react':
         specifier: workspace:*
-        version: link:../../src/live2d-react
+        version: link:../../packages/live2d-react
       '@ema-agent/llm':
         specifier: workspace:*
-        version: link:../../src/llm
+        version: link:../../packages/llm
       '@ema-agent/mcp':
         specifier: workspace:*
-        version: link:../../src/mcp
+        version: link:../../packages/mcp
       '@ema-agent/narrative':
         specifier: workspace:*
-        version: link:../../src/narrative
+        version: link:../../packages/narrative
       '@ema-agent/permission':
         specifier: workspace:*
-        version: link:../../src/permission
+        version: link:../../packages/permission
       '@ema-agent/providers':
         specifier: workspace:*
-        version: link:../../src/providers
+        version: link:../../packages/providers
       '@ema-agent/server':
         specifier: workspace:*
         version: link:../server
       '@ema-agent/session':
         specifier: workspace:*
-        version: link:../../src/session
+        version: link:../../packages/session
       '@ema-agent/skills':
         specifier: workspace:*
-        version: link:../../src/skills
+        version: link:../../packages/skills
       '@ema-agent/speech':
         specifier: workspace:*
-        version: link:../../src/speech
+        version: link:../../packages/speech
       '@ema-agent/stage':
         specifier: workspace:*
-        version: link:../../src/stage
+        version: link:../../packages/stage
       '@ema-agent/storage':
         specifier: workspace:*
-        version: link:../../src/storage
+        version: link:../../packages/storage
       '@ema-agent/stt':
         specifier: workspace:*
-        version: link:../../src/stt
+        version: link:../../packages/stt
       '@ema-agent/system':
         specifier: workspace:*
-        version: link:../../src/system
+        version: link:../../packages/system
       '@ema-agent/tasks':
         specifier: workspace:*
-        version: link:../../src/tasks
+        version: link:../../packages/tasks
       '@ema-agent/token':
         specifier: workspace:*
-        version: link:../../src/token
+        version: link:../../packages/token
       '@ema-agent/tools':
         specifier: workspace:*
-        version: link:../../src/tools
+        version: link:../../packages/tools
       '@ema-agent/turn':
         specifier: workspace:*
-        version: link:../../src/turn
+        version: link:../../packages/turn
       '@ema-agent/ui':
         specifier: workspace:*
-        version: link:../../src/ui
+        version: link:../../packages/ui
       '@lemonneko/crop-empty-pixels':
         specifier: ^0.1.1
         version: 0.1.1
@@ -256,112 +256,112 @@ importers:
     dependencies:
       '@ema-agent/agent':
         specifier: workspace:*
-        version: link:../../src/agent
+        version: link:../../packages/agent
       '@ema-agent/attachments':
         specifier: workspace:*
-        version: link:../../src/attachments
+        version: link:../../packages/attachments
       '@ema-agent/backup':
         specifier: workspace:*
-        version: link:../../src/backup
+        version: link:../../packages/backup
       '@ema-agent/builtin-tools':
         specifier: workspace:*
-        version: link:../../src/builtin-tools
+        version: link:../../packages/builtin-tools
       '@ema-agent/characters':
         specifier: workspace:*
-        version: link:../../src/characters
+        version: link:../../packages/characters
       '@ema-agent/commands':
         specifier: workspace:*
-        version: link:../../src/commands
+        version: link:../../packages/commands
       '@ema-agent/compact':
         specifier: workspace:*
-        version: link:../../src/compact
+        version: link:../../packages/compact
       '@ema-agent/computer-use':
         specifier: workspace:*
-        version: link:../../src/computer-use
+        version: link:../../packages/computer-use
       '@ema-agent/context':
         specifier: workspace:*
-        version: link:../../src/context
+        version: link:../../packages/context
       '@ema-agent/embed':
         specifier: workspace:*
-        version: link:../../src/embed
+        version: link:../../packages/embed
       '@ema-agent/git':
         specifier: workspace:*
-        version: link:../../src/git
+        version: link:../../packages/git
       '@ema-agent/goal':
         specifier: workspace:*
-        version: link:../../src/goal
+        version: link:../../packages/goal
       '@ema-agent/llm':
         specifier: workspace:*
-        version: link:../../src/llm
+        version: link:../../packages/llm
       '@ema-agent/logging':
         specifier: workspace:*
-        version: link:../../src/logging
+        version: link:../../packages/logging
       '@ema-agent/mcp':
         specifier: workspace:*
-        version: link:../../src/mcp
+        version: link:../../packages/mcp
       '@ema-agent/memory':
         specifier: workspace:*
-        version: link:../../src/memory
+        version: link:../../packages/memory
       '@ema-agent/narrative':
         specifier: workspace:*
-        version: link:../../src/narrative
+        version: link:../../packages/narrative
       '@ema-agent/permission':
         specifier: workspace:*
-        version: link:../../src/permission
+        version: link:../../packages/permission
       '@ema-agent/providers':
         specifier: workspace:*
-        version: link:../../src/providers
+        version: link:../../packages/providers
       '@ema-agent/rerank':
         specifier: workspace:*
-        version: link:../../src/rerank
+        version: link:../../packages/rerank
       '@ema-agent/sandbox':
         specifier: workspace:*
-        version: link:../../src/sandbox
+        version: link:../../packages/sandbox
       '@ema-agent/session':
         specifier: workspace:*
-        version: link:../../src/session
+        version: link:../../packages/session
       '@ema-agent/settings':
         specifier: workspace:*
-        version: link:../../src/settings
+        version: link:../../packages/settings
       '@ema-agent/skills':
         specifier: workspace:*
-        version: link:../../src/skills
+        version: link:../../packages/skills
       '@ema-agent/speech':
         specifier: workspace:*
-        version: link:../../src/speech
+        version: link:../../packages/speech
       '@ema-agent/stage':
         specifier: workspace:*
-        version: link:../../src/stage
+        version: link:../../packages/stage
       '@ema-agent/storage':
         specifier: workspace:*
-        version: link:../../src/storage
+        version: link:../../packages/storage
       '@ema-agent/stt':
         specifier: workspace:*
-        version: link:../../src/stt
+        version: link:../../packages/stt
       '@ema-agent/system':
         specifier: workspace:*
-        version: link:../../src/system
+        version: link:../../packages/system
       '@ema-agent/tasks':
         specifier: workspace:*
-        version: link:../../src/tasks
+        version: link:../../packages/tasks
       '@ema-agent/tools':
         specifier: workspace:*
-        version: link:../../src/tools
+        version: link:../../packages/tools
       '@ema-agent/tts':
         specifier: workspace:*
-        version: link:../../src/tts
+        version: link:../../packages/tts
       '@ema-agent/turn':
         specifier: workspace:*
-        version: link:../../src/turn
+        version: link:../../packages/turn
       '@ema-agent/usage':
         specifier: workspace:*
-        version: link:../../src/usage
+        version: link:../../packages/usage
       '@ema-agent/vishot-capture':
         specifier: workspace:*
-        version: link:../../src/vishot-capture
+        version: link:../../packages/vishot-capture
       '@ema-agent/vision':
         specifier: workspace:*
-        version: link:../../src/vision
+        version: link:../../packages/vision
       '@hono/node-server':
         specifier: ^2.1.1
         version: 2.1.1(hono@4.12.18)
@@ -400,7 +400,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/agent:
+  packages/agent:
     dependencies:
       '@ema-agent/llm':
         specifier: workspace:*
@@ -434,7 +434,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/attachments:
+  packages/attachments:
     dependencies:
       '@ema-agent/session':
         specifier: workspace:*
@@ -465,7 +465,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/backup:
+  packages/backup:
     dependencies:
       '@ema-agent/storage':
         specifier: workspace:*
@@ -499,7 +499,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/builtin-tools:
+  packages/builtin-tools:
     dependencies:
       '@ema-agent/computer-use':
         specifier: workspace:*
@@ -621,7 +621,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/characters:
+  packages/characters:
     dependencies:
       '@ema-agent/storage':
         specifier: workspace:*
@@ -646,7 +646,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/commands:
+  packages/commands:
     dependencies:
       '@ema-agent/attachments':
         specifier: workspace:*
@@ -701,7 +701,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/compact:
+  packages/compact:
     dependencies:
       '@ema-agent/llm':
         specifier: workspace:*
@@ -732,7 +732,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/computer-use:
+  packages/computer-use:
     dependencies:
       zod:
         specifier: ^4
@@ -751,7 +751,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/context:
+  packages/context:
     dependencies:
       '@ema-agent/attachments':
         specifier: workspace:*
@@ -794,7 +794,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/embed:
+  packages/embed:
     dependencies:
       '@ema-agent/providers':
         specifier: workspace:*
@@ -813,7 +813,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/git:
+  packages/git:
     devDependencies:
       '@types/node':
         specifier: ^20.0.0
@@ -828,7 +828,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/goal:
+  packages/goal:
     dependencies:
       '@ema-agent/storage':
         specifier: workspace:*
@@ -847,7 +847,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/live2d-react:
+  packages/live2d-react:
     dependencies:
       '@laplace.live/pixijs-live2d':
         specifier: 0.6.1
@@ -884,7 +884,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/llm:
+  packages/llm:
     dependencies:
       '@anthropic-ai/sdk':
         specifier: ^0.135.0
@@ -912,7 +912,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/logging:
+  packages/logging:
     devDependencies:
       '@types/node':
         specifier: ^20.0.0
@@ -927,7 +927,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/mcp:
+  packages/mcp:
     dependencies:
       '@ema-agent/llm':
         specifier: workspace:*
@@ -967,7 +967,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/memory:
+  packages/memory:
     dependencies:
       '@ema-agent/git':
         specifier: workspace:*
@@ -995,7 +995,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/narrative:
+  packages/narrative:
     dependencies:
       '@ema-agent/embed':
         specifier: workspace:*
@@ -1035,7 +1035,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/permission:
+  packages/permission:
     dependencies:
       '@ema-agent/settings':
         specifier: workspace:*
@@ -1060,7 +1060,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/prompts:
+  packages/prompts:
     dependencies:
       '@ema-agent/builtin-tools':
         specifier: workspace:*
@@ -1082,7 +1082,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/providers:
+  packages/providers:
     dependencies:
       '@ema-agent/storage':
         specifier: workspace:*
@@ -1098,7 +1098,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/rerank:
+  packages/rerank:
     dependencies:
       '@ema-agent/providers':
         specifier: workspace:*
@@ -1117,7 +1117,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/sandbox:
+  packages/sandbox:
     dependencies:
       '@ema-agent/settings':
         specifier: workspace:*
@@ -1139,7 +1139,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/session:
+  packages/session:
     dependencies:
       '@ema-agent/llm':
         specifier: workspace:*
@@ -1167,7 +1167,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/settings:
+  packages/settings:
     dependencies:
       '@ema-agent/logging':
         specifier: workspace:*
@@ -1192,7 +1192,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/skills:
+  packages/skills:
     dependencies:
       '@ema-agent/logging':
         specifier: workspace:*
@@ -1223,7 +1223,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/speech:
+  packages/speech:
     dependencies:
       '@ema-agent/logging':
         specifier: workspace:*
@@ -1254,7 +1254,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/stage:
+  packages/stage:
     devDependencies:
       '@types/node':
         specifier: ^20.0.0
@@ -1269,7 +1269,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/storage:
+  packages/storage:
     dependencies:
       '@ema-agent/logging':
         specifier: workspace:*
@@ -1300,7 +1300,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/stt:
+  packages/stt:
     dependencies:
       '@ema-agent/providers':
         specifier: workspace:*
@@ -1319,7 +1319,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/system:
+  packages/system:
     devDependencies:
       '@types/node':
         specifier: ^20.0.0
@@ -1334,7 +1334,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/tasks:
+  packages/tasks:
     dependencies:
       '@ema-agent/storage':
         specifier: workspace:*
@@ -1353,7 +1353,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/token:
+  packages/token:
     dependencies:
       '@ema-agent/llm':
         specifier: workspace:*
@@ -1372,7 +1372,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/tools:
+  packages/tools:
     dependencies:
       '@ema-agent/computer-use':
         specifier: workspace:*
@@ -1439,7 +1439,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/tts:
+  packages/tts:
     dependencies:
       '@ema-agent/providers':
         specifier: workspace:*
@@ -1464,7 +1464,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/turn:
+  packages/turn:
     dependencies:
       '@ema-agent/agent':
         specifier: workspace:*
@@ -1546,7 +1546,7 @@ importers:
         specifier: ^4
         version: 4.4.3
 
-  src/ui:
+  packages/ui:
     dependencies:
       '@codemirror/commands':
         specifier: 6.11.1
@@ -1697,7 +1697,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/usage:
+  packages/usage:
     dependencies:
       '@ema-agent/logging':
         specifier: workspace:*
@@ -1716,7 +1716,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/vishot-capture:
+  packages/vishot-capture:
     dependencies:
       '@ema-agent/settings':
         specifier: workspace:*
@@ -1744,7 +1744,7 @@ importers:
         specifier: ^2.0.0
         version: 2.1.9(@types/node@20.19.39)(jsdom@26.1.0(canvas@2.11.2))(msw@2.14.6(@types/node@20.19.39)(typescript@5.9.3))
 
-  src/vision:
+  packages/vision:
     dependencies:
       '@ema-agent/llm':
         specifier: workspace:*
@@ -4140,9 +4140,6 @@ packages:
 
   '@types/geojson@7946.0.16':
     resolution: {integrity: sha512-6C8nqWur3j98U6+lXDfTUWIfgvZU+EumvpHKcYjujKH7woYyLj2sUmff0tRhrqM7BohUw7Pz3ZB1jj2gW9Fvmg==}
-
-  '@types/hast@3.0.4':
-    resolution: {integrity: sha512-WPs+bbQw5aCj+x6laNGWLH3wviHtoCv/P3+otBhbOhJgG8qtpdAMlTCxLtsTWA7LH1Oh/bFCHsBn0TPS5m30EQ==}
 
   '@types/hast@3.0.5':
     resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==}
@@ -7138,6 +7135,7 @@ packages:
   tsconfck@3.1.6:
     resolution: {integrity: sha512-ks6Vjr/jEw0P1gmOVwutM3B7fWxoWBL2KRDb1JfqGVawBmO5UsvmWOQFGHBPl5yxYz4eERr19E6L7NMv+Fej4w==}
     engines: {node: ^18 || >=20}
+    deprecated: unmaintained
     hasBin: true
     peerDependencies:
       typescript: ^5.0.0
@@ -8358,7 +8356,7 @@ snapshots:
     dependencies:
       '@types/estree': 1.0.8
       '@types/estree-jsx': 1.0.5
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
       '@types/mdx': 2.0.13
       acorn: 8.16.0
       collapse-white-space: 2.1.0
@@ -9682,10 +9680,6 @@ snapshots:
   '@types/estree@1.0.8': {}
 
   '@types/geojson@7946.0.16': {}
-
-  '@types/hast@3.0.4':
-    dependencies:
-      '@types/unist': 3.0.3
 
   '@types/hast@3.0.5':
     dependencies:
@@ -11284,7 +11278,7 @@ snapshots:
 
   hast-util-classnames@3.0.0:
     dependencies:
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
       space-separated-tokens: 2.0.2
 
   hast-util-from-dom@5.0.1:
@@ -11322,7 +11316,7 @@ snapshots:
 
   hast-util-has-property@3.0.0:
     dependencies:
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
 
   hast-util-is-element@3.0.0:
     dependencies:
@@ -11356,7 +11350,7 @@ snapshots:
 
   hast-util-select@6.0.4:
     dependencies:
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
       '@types/unist': 3.0.3
       bcp-47-match: 2.0.3
       comma-separated-tokens: 2.0.3
@@ -11376,7 +11370,7 @@ snapshots:
     dependencies:
       '@types/estree': 1.0.8
       '@types/estree-jsx': 1.0.5
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
       comma-separated-tokens: 2.0.3
       devlop: 1.1.0
       estree-util-attach-comments: 3.0.0
@@ -11439,7 +11433,7 @@ snapshots:
 
   hast-util-to-string@3.0.1:
     dependencies:
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
 
   hast-util-to-text@4.0.2:
     dependencies:
@@ -12948,7 +12942,7 @@ snapshots:
 
   rehype-class-names@2.0.0:
     dependencies:
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
       hast-util-classnames: 3.0.0
       hast-util-select: 6.0.4
       unified: 11.0.5
@@ -12980,7 +12974,7 @@ snapshots:
   rehype-recma@1.0.0:
     dependencies:
       '@types/estree': 1.0.8
-      '@types/hast': 3.0.4
+      '@types/hast': 3.0.5
       hast-util-to-estree: 3.1.3
     transitivePeerDependencies:
       - supports-color

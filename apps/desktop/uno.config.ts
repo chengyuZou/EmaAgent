@@ -15,7 +15,7 @@ import {
 } from '@ema-agent/ui/uno.config';
 // 服务来源的 iconKey 来自 API, 静态扫描看不到, 因此构建配置直接读取图标注册表.
 // 用户可以填写 lobe-icons 类名, 所以这些图标全部加入保留列表.
-import { PROVIDER_ICON_CLASS_SAFELIST } from '../../src/ui/icons/providers/registry.ts';
+import { PROVIDER_ICON_CLASS_SAFELIST } from '../../packages/ui/src/icons/providers/registry.ts';
 
 const LOBE_ICON_SAFELIST = Object.keys((lobeIconsJson as { icons: Record<string, unknown> }).icons)
   .map((name) => `i-lobe-icons:${name}`);
@@ -42,9 +42,9 @@ const config: UserConfig = {
   content: {
     filesystem: [
       'src/**/*.{ts,tsx}',
-      '../../src/ui/components/**/*.tsx',
-      '../../src/live2d-react/*.tsx',
-      '../../src/builtin-tools/tools/**/UI.tsx',
+      '../../packages/ui/src/components/**/*.tsx',
+      '../../packages/live2d-react/src/*.tsx',
+      '../../packages/builtin-tools/src/tools/**/UI.tsx',
     ],
   },
 };
