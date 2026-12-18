@@ -1,7 +1,7 @@
 import * as RadixPopover from '@radix-ui/react-popover';
 import type { CSSProperties, ReactNode } from 'react';
 import { cn } from '../utils/cn.js';
-import { Tooltip } from './Tooltip.js';
+import { Tooltip } from './tooltip.js';
 
 export interface PopoverProps {
   /** Trigger element. The trigger ref forwarding is handled by Radix. */

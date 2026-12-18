@@ -1,12 +1,12 @@
 
 import { useState } from 'react';
-import { Button } from './Button.js';
-import { IconButton } from './IconButton.js';
-import { Dialog } from './Dialog.js';
-import { Popover } from './Popover.js';
-import { Tooltip, TooltipProvider } from './Tooltip.js';
-import { DropdownMenu } from './DropdownMenu.js';
-import { Select } from './Select.js';
+import { Button } from './button.js';
+import { IconButton } from './icon-button.js';
+import { Dialog } from './dialog.js';
+import { Popover } from './popover.js';
+import { Tooltip, TooltipProvider } from './tooltip.js';
+import { DropdownMenu } from './dropdown-menu.js';
+import { Select } from './select.js';
 
 export default { title: 'Atoms / Overlays' };
 

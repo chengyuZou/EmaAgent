@@ -9,7 +9,7 @@ import {
 } from '../consolidation/consolidation.js';
 import { MEMORY_CONSOLIDATION_INPUT_BYTES } from '../capacity/limits.js';
 import { RELATIONSHIP_CONSOLIDATION_SYSTEM } from './prompt.js';
-import type { ConsolidateMemory } from '../jobs/runConsolidationJobs.js';
+import type { ConsolidateMemory } from '../jobs/run-consolidation-jobs.js';
 
 const RELATIONSHIP_ROOT_FILES = [
   'shared_user_memory.md',

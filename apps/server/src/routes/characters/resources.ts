@@ -5,7 +5,7 @@ import { Readable } from 'node:stream';
 import { Hono, type Context } from 'hono';
 import { z } from 'zod';
 import type { CharacterStore } from '@ema-agent/characters';
-import { REQUEST_VALUE_LIMITS } from '../../platform/requestBudget.js';
+import { REQUEST_VALUE_LIMITS } from '../../platform/request-budget.js';
 import { characterError } from './errors.js';
 import { jsonBody } from '../validate.js';
 

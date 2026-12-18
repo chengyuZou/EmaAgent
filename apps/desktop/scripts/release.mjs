@@ -5,9 +5,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { copyReleaseWorkspace, assembleReleaseApp } from './releaseWorkspace.mjs';
-import { checkReleaseFiles, checkReleaseServer, checkReleaseVersions } from './releaseCheck.mjs';
-import { buildComputerUse } from './buildComputerUse.mjs';
+import { copyReleaseWorkspace, assembleReleaseApp } from './release-workspace.mjs';
+import { checkReleaseFiles, checkReleaseServer, checkReleaseVersions } from './release-check.mjs';
+import { buildComputerUse } from './build-computer-use.mjs';
 
 const desktop = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const repository = path.resolve(desktop, '../..');

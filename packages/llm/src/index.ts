@@ -1,7 +1,7 @@
 export {
   createLLMCall,
   createLLMCompletion,
-} from './languageModel.js';
+} from './language-model.js';
 export { createAssistantThinkingBlock } from './message.js';
 export {
   ContextWindowExceededError,

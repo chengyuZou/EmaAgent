@@ -3,16 +3,16 @@ import { useEffect } from 'react';
 import { create } from 'zustand';
 import { settingsApi } from '../api/settings.js';
 import { setThemeHue, setThemeRadius } from '@ema-agent/ui/utils';
-import { tauriBridge } from '../lib/tauri/tauriBridge.js';
+import { tauriBridge } from '../lib/tauri/tauri-bridge.js';
 import { showToast } from '../lib/notifications/toast.js';
-import type { ThemeSettings } from '@ema-agent/server/settings/themeSetting.js';
+import type { ThemeSettings } from '@ema-agent/server/settings/theme-setting.js';
 import {
   DEFAULT_THEME_SETTINGS,
   READING_FONT_FALLBACK,
   CODE_FONT_FALLBACK,
-} from '@ema-agent/server/settings/themeCatalog.js';
+} from '@ema-agent/server/settings/theme-catalog.js';
 import { useCharacterStore } from './character.js';
-import { sampleActiveCharacterHue } from '../theme/dynamicHue.js';
+import { sampleActiveCharacterHue } from '../theme/dynamic-hue.js';
 
 const THEME_ATTR  = 'data-theme';
 

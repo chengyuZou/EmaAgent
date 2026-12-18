@@ -1,11 +1,7 @@
-#[path = "captionWindow.rs"]
 pub mod caption_window;
 pub mod commands;
-#[path = "petPointer.rs"]
 pub mod pet_pointer;
-#[path = "stageInteraction.rs"]
 pub mod stage_interaction;
-#[path = "webviewMedia.rs"]
 pub mod webview_media;
 
 use serde::Serialize;

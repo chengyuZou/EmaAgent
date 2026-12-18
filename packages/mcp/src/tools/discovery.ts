@@ -4,10 +4,10 @@ import { buildTool, contextOk }  from '@ema-agent/tools';
 import type { Tool }             from '@ema-agent/tools';
 import type { McpToolInfo }      from '../types.js';
 import { buildMcpToolName }      from '../types.js';
-import type { McpServerManager } from '../serverManager.js';
+import type { McpServerManager } from '../server-manager.js';
 import type { McpToolOutput }    from './execution.js';
 import { projectMcpToolOutput }  from './execution.js';
-import { assertMcpToolSchemaLimits } from './toolSchemaLimits.js';
+import { assertMcpToolSchemaLimits } from './tool-schema-limits.js';
 
 const MAX_DESCRIPTION_LEN = 4096;
 

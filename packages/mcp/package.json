@@ -9,8 +9,8 @@
       "types": "./dist/index.d.ts"
     },
     "./serverName": {
-      "import": "./dist/serverName.js",
-      "types": "./dist/serverName.d.ts"
+      "import": "./dist/server-name.js",
+      "types": "./dist/server-name.d.ts"
     }
   },
   "main": "./dist/index.js",

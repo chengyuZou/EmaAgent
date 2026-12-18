@@ -5,13 +5,13 @@ export {
   relationshipCharacterDir,
   memorySummaryFile,
 } from './common/paths.js';
-export { readMemorySummary } from './common/memorySummary.js';
-export { measureMemoryStorageBytes } from './capacity/measureStorageBytes.js';
+export { readMemorySummary } from './common/memory-summary.js';
+export { measureMemoryStorageBytes } from './capacity/measure-storage-bytes.js';
 export {
   evaluateMemoryCapacity,
   type MemoryCapacity,
   type MemoryCapacityLevel,
-} from './capacity/memoryCapacity.js';
+} from './capacity/memory-capacity.js';
 export {
   MEMORY_CONSOLIDATION_CHECK_INTERVAL_MS,
   MEMORY_CONSOLIDATION_ITEMS,
@@ -36,14 +36,14 @@ export {
   serializeRelationshipTurn,
   type RelationshipExtractionInput,
 } from './relationship/extraction.js';
-export { runExtractionJobs, type ExtractionRunStats } from './jobs/runExtractionJobs.js';
+export { runExtractionJobs, type ExtractionRunStats } from './jobs/run-extraction-jobs.js';
 export {
   runConsolidationJobs,
   type ConsolidateMemory,
   type ConsolidationKind,
-} from './jobs/runConsolidationJobs.js';
-export { runMaintenanceJob } from './jobs/runMaintenanceJobs.js';
-export { createExtractTurn, type CreateExtractTurnDeps, type ExtractTurn } from './extractTurn.js';
+} from './jobs/run-consolidation-jobs.js';
+export { runMaintenanceJob } from './jobs/run-maintenance-jobs.js';
+export { createExtractTurn, type CreateExtractTurnDeps, type ExtractTurn } from './extract-turn.js';
 export {
   applyConsolidationEdits,
   parseConsolidationEdits,
@@ -61,7 +61,7 @@ export {
   createRelationshipConsolidate,
   type RelationshipConsolidationDeps,
 } from './relationship/consolidation.js';
-export { readRelationshipMemoryForTurn } from './relationship/readForTurn.js';
+export { readRelationshipMemoryForTurn } from './relationship/read-for-turn.js';
 export { MEMORY_GUIDANCE } from './prompt.js';
 export {
   searchMemoryFiles,
@@ -81,4 +81,4 @@ export {
   type MemorySearchResponse,
   type ReadMemory,
   type SearchMemory,
-} from './common/memoryFiles.js';
+} from './common/memory-files.js';

@@ -8,7 +8,7 @@ import {
 } from '../consolidation/consolidation.js';
 import { MEMORY_CONSOLIDATION_INPUT_BYTES } from '../capacity/limits.js';
 import { WORK_CONSOLIDATION_SYSTEM } from './prompt.js';
-import type { ConsolidateMemory } from '../jobs/runConsolidationJobs.js';
+import type { ConsolidateMemory } from '../jobs/run-consolidation-jobs.js';
 
 // 摘要用于 Turn reminder. 整合 Prompt 要求从正式记忆与新证据重写,
 // 避免旧摘要被反复当作新证据复制.

@@ -9,8 +9,8 @@
       "types": "./dist/index.d.ts"
     },
     "./identity": {
-      "import": "./dist/identity/builtinTools.js",
-      "types": "./dist/identity/builtinTools.d.ts"
+      "import": "./dist/identity/builtin-tools.js",
+      "types": "./dist/identity/builtin-tools.d.ts"
     },
     "./settings": {
       "types": "./dist/settings.d.ts",

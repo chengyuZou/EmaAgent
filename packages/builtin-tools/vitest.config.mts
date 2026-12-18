@@ -3,6 +3,6 @@ import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
   test: {
-    css: { include: [/fileDiff\.css/] },
+    css: { include: [/file-diff\.css/] },
   },
 });

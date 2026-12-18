@@ -6,7 +6,7 @@ import {
 } from '@ema-agent/speech';
 import type { SpeechComposition } from '../../composition/speech.js';
 import type { TranscriptionRequest, TranscriptionResult } from '@ema-agent/stt';
-import { REQUEST_VALUE_LIMITS } from '../../platform/requestBudget.js';
+import { REQUEST_VALUE_LIMITS } from '../../platform/request-budget.js';
 import { providerError } from './configs.js';
 import { jsonBody } from '../validate.js';
 

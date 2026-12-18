@@ -12,17 +12,17 @@
       "import": "./dist/ui.js",
       "types": "./dist/ui.d.ts"
     },
-    "./fileDiff.css": "./styles/fileDiff.css",
+    "./fileDiff.css": "./styles/file-diff.css",
     "./identity": {
-      "import": "./dist/BuiltinToolIdentity.js",
-      "types": "./dist/BuiltinToolIdentity.d.ts"
+      "import": "./dist/builtin-tool-identity.js",
+      "types": "./dist/builtin-tool-identity.d.ts"
     }
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
     "dist",
-    "styles/fileDiff.css"
+    "styles/file-diff.css"
   ],
   "scripts": {
     "build": "rimraf dist && tsc -p tsconfig.json",

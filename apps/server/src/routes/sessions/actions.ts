@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { SessionPlanGoalConflictError, SessionWorkBlockedError, type SessionStore } from '@ema-agent/session';
 import type { TurnStore } from '@ema-agent/turn';
 import { jsonBody } from '../validate.js';
-import type { ArchivedSessionsDeletionResult } from '../../application/sessionActions.js';
+import type { ArchivedSessionsDeletionResult } from '../../application/session-actions.js';
 
 const patchSessionBody = z.object({
   title: z.string().min(1).max(200).optional(),

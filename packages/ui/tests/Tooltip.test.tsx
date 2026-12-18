@@ -1,9 +1,9 @@
 import { act } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { Tooltip, TooltipProvider } from '../src/components/Tooltip.js';
-import { DropdownMenu } from '../src/components/DropdownMenu.js';
-import { Popover } from '../src/components/Popover.js';
+import { Tooltip, TooltipProvider } from '../src/components/tooltip.js';
+import { DropdownMenu } from '../src/components/dropdown-menu.js';
+import { Popover } from '../src/components/popover.js';
 
 let container: HTMLDivElement;
 let root: Root;

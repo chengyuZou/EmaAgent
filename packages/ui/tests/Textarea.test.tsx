@@ -1,7 +1,7 @@
 import { act } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { Textarea } from '../src/components/Textarea.js';
+import { Textarea } from '../src/components/textarea.js';
 
 class ResizeObserverMock {
   static instances: ResizeObserverMock[] = [];

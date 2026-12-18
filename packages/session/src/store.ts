@@ -20,7 +20,7 @@ import {
   toSearchHit,
   toSession,
   toSessionListItem,
-} from './persistence/rowMapping.js';
+} from './persistence/row-mapping.js';
 import type {
   Session,
   ArchivedSession,

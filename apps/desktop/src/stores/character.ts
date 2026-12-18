@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { AppEvent } from '@ema-agent/server/application/appEvents.js';
+import type { AppEvent } from '@ema-agent/server/application/app-events.js';
 import {
   charactersApi,
   type Character,

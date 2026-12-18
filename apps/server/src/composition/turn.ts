@@ -42,12 +42,12 @@ import {
 import type { UsageRecorder } from '@ema-agent/usage';
 import { createVisionCall, VisionError, type CallVision, type VisionImageMime } from '@ema-agent/vision';
 import { ensureScratchpadDir, scratchpadTurnDir } from '../platform/paths.js';
-import type { AppEvent } from '../application/appEvents.js';
+import type { AppEvent } from '../application/app-events.js';
 import type { DatabaseComposition } from './database.js';
 import type { NarrativeComposition } from './narrative.js';
 import type { ProvidersComposition } from './providers.js';
 import type { ToolsComposition } from './tools.js';
-import { dispatchTurnEvents, type TurnEventDispatchDeps } from '../application/turnEventDispatch.js';
+import { dispatchTurnEvents, type TurnEventDispatchDeps } from '../application/turn-event-dispatch.js';
 
 /** 单个文件只取前 32768 个 UTF-16 码元, 不是按字节截断. 工作区指令不改变工具权限. */
 const WORKSPACE_INSTRUCTION_MAX_CHARS = 32 * 1024;

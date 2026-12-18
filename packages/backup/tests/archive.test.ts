@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { extractSessionArchive } from '../src/import/archive.js';
-import { writeZip } from './zipFixtures.js';
+import { writeZip } from './zip-fixtures.js';
 
 const roots: string[] = [];
 afterEach(() => roots.splice(0).forEach(root => fs.rmSync(root, { recursive: true, force: true })));

@@ -1,7 +1,5 @@
 pub mod commands;
-#[path = "permissionNotification.rs"]
 mod permission_notification;
-#[path = "sessionNotification.rs"]
 mod session_notification;
 #[cfg(windows)]
 mod windows;

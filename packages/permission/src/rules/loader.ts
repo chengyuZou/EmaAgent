@@ -1,6 +1,6 @@
 import type { SettingsStore } from '@ema-agent/settings';
 import type { PermissionRule } from '../types.js';
-import { parsePermissionRuleKey } from './permissionRuleParser.js';
+import { parsePermissionRuleKey } from './permission-rule-parser.js';
 import {
   permissionRulesProjectAllowSetting,
   permissionRulesProjectAskSetting,

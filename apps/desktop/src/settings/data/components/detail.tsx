@@ -1,13 +1,13 @@
 import type { CSSProperties, JSX } from 'react';
-import { MarkdownMedia } from '../../../lib/markdownMedia.js';
-import { MORPH_NAME } from '../viewTransition.js';
-import { SubagentPanel } from '../../../chat/sidePanel/tabs/subagents/SubagentPanel.js';
-import { AttachmentDetail } from './attachmentDetail.js';
-import { AudioDetail } from './audioDetail.js';
-import { GoalDetail } from './goalDetail.js';
-import { MessageDetail } from './messageDetail.js';
-import { TokenDetail } from './tokenDetail.js';
-import { TurnDetail } from './turnDetail.js';
+import { MarkdownMedia } from '../../../lib/markdown-media.js';
+import { MORPH_NAME } from '../view-transition.js';
+import { SubagentPanel } from '../../../chat/side-panel/tabs/subagents/subagent-panel.js';
+import { AttachmentDetail } from './attachment-detail.js';
+import { AudioDetail } from './audio-detail.js';
+import { GoalDetail } from './goal-detail.js';
+import { MessageDetail } from './message-detail.js';
+import { TokenDetail } from './token-detail.js';
+import { TurnDetail } from './turn-detail.js';
 
 export interface StorageDetailTarget {
   readonly kind: 'turns' | 'messages' | 'token' | 'goals' | 'attachments' | 'audio' | 'subagents';

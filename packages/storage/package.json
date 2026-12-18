@@ -9,8 +9,8 @@
       "types": "./dist/index.d.ts"
     },
     "./dataPaths": {
-      "types": "./dist/dataPaths.d.ts",
-      "import": "./dist/dataPaths.js"
+      "types": "./dist/data-paths.d.ts",
+      "import": "./dist/data-paths.js"
     }
   },
   "main": "./dist/index.js",
@@ -24,8 +24,8 @@
     "test": "vitest run --maxWorkers=1 --minWorkers=1",
     "test:watch": "vitest --maxWorkers=1 --minWorkers=1",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "migrate": "tsx src/database/migrateCli.ts",
-    "migrate:status": "tsx src/database/migrateCli.ts --status",
+    "migrate": "tsx src/database/migrate-cli.ts",
+    "migrate:status": "tsx src/database/migrate-cli.ts --status",
     "clean": "rimraf dist"
   },
   "dependencies": {

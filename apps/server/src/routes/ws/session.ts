@@ -29,7 +29,7 @@ import { upgradeWebSocket } from '@hono/node-server';
 import { Hono } from 'hono';
 import type { WSContext } from 'hono/ws';
 import { z } from 'zod';
-import { REQUEST_VALUE_LIMITS } from '../../platform/requestBudget.js';
+import { REQUEST_VALUE_LIMITS } from '../../platform/request-budget.js';
 
 const attachmentBlockSchema = z.discriminatedUnion(
   'type',

@@ -13,8 +13,8 @@
       "import": "./dist/settings.js"
     },
     "./commandEnvironment": {
-      "types": "./dist/commandEnvironment.d.ts",
-      "import": "./dist/commandEnvironment.js"
+      "types": "./dist/command-environment.d.ts",
+      "import": "./dist/command-environment.js"
     }
   },
   "main": "./dist/index.js",

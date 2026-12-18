@@ -4,7 +4,7 @@ import { Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { Open } from 'unzipper';
 import { SessionImportError } from '../errors.js';
-import { normalizeArchivePath, resolveInside } from './pathPolicy.js';
+import { normalizeArchivePath, resolveInside } from './path-policy.js';
 
 // 直接读取磁盘上的 ZIP 不限制压缩文件大小, 但解压不能无限占用磁盘.
 const MAX_EXPANDED_BYTES = 8 * 1024 * 1024 * 1024;

@@ -1,11 +1,11 @@
-export { BackgroundProcess, FOREGROUND_COMMAND_WAIT_MS } from './backgroundProcess.js';
-export type { BackgroundProcessDeps } from './backgroundProcess.js';
+export { BackgroundProcess, FOREGROUND_COMMAND_WAIT_MS } from './background-process.js';
+export type { BackgroundProcessDeps } from './background-process.js';
 export type {
   BackgroundProcessInsertRecord,
   BackgroundProcessRecord,
   BackgroundProcessStore,
   BackgroundProcessTerminalRecord,
-} from './backgroundProcessStore.js';
+} from './background-process-store.js';
 export {
   DEFAULT_BACKGROUND_PROCESS_SETTINGS,
   maxConcurrentBackgroundSetting,

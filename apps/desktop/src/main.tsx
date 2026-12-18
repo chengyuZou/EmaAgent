@@ -4,8 +4,8 @@ import './styles/index.css';
 import 'katex/dist/katex.min.css';
 import { createRoot } from 'react-dom/client';
 import { TooltipProvider } from '@ema-agent/ui';
-import { ErrorBoundary } from './lib/errorBoundary.js';
-import { App } from './App.js';
+import { ErrorBoundary } from './lib/error-boundary.js';
+import { App } from './app.js';
 
 const container = document.getElementById('root');
 if (!container) throw new Error('root element missing in index.html');

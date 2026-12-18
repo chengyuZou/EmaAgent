@@ -1,11 +1,11 @@
 import { memo, useCallback, useEffect, useRef, useState, type CSSProperties, type JSX } from 'react';
 import { Button, EmptyState, Skeleton, Tooltip } from '@ema-agent/ui';
 import type { SessionSummary } from '../../../api/sessions.js';
-import { storageStatsApi, type DataDirStats, type SessionStats } from '../../../api/storageStats.js';
-import { useCollapsibleBody } from '../../../chat/messages/messageExpansion.js';
+import { storageStatsApi, type DataDirStats, type SessionStats } from '../../../api/storage-stats.js';
+import { useCollapsibleBody } from '../../../chat/messages/message-expansion.js';
 import { formatSessionTitle } from '../../../stores/session.js';
-import { subscribeStorageChanges } from '../storageEvents.js';
-import { fmtBytes, fmtDateShort, fmtDuration, fmtTokens } from '../../../lib/resourceFormat.js';
+import { subscribeStorageChanges } from '../storage-events.js';
+import { fmtBytes, fmtDateShort, fmtDuration, fmtTokens } from '../../../lib/resource-format.js';
 import type { StorageDetailTarget } from './detail.js';
 
 interface StorageListProps {

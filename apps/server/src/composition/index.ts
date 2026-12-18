@@ -1,9 +1,9 @@
 import { characterStageVocabulary } from '@ema-agent/characters';
 import { closeWebRequests } from '@ema-agent/builtin-tools';
 import type { BackgroundProcessNotifiableStatus } from '@ema-agent/tools';
-import { AppEvents } from '../application/appEvents.js';
+import { AppEvents } from '../application/app-events.js';
 import { SessionSocketConnections } from '../routes/ws/session.js';
-import type { TurnEventDispatchDeps } from '../application/turnEventDispatch.js';
+import type { TurnEventDispatchDeps } from '../application/turn-event-dispatch.js';
 import { openBackup, type BackupComposition } from './backup.js';
 import { openCharacters, type CharactersComposition } from './characters.js';
 import { openCommands, type CommandsComposition } from './commands.js';
@@ -15,8 +15,8 @@ import { openSettings, type SettingsComposition } from './settings.js';
 import { openSpeech, type SpeechComposition } from './speech.js';
 import { openTools, type ToolsComposition } from './tools.js';
 import { openTurns, type TurnComposition } from './turn.js';
-import { openVishotCapture } from './vishotCapture.js';
-import { openComputerUse } from './computerUse.js';
+import { openVishotCapture } from './vishot-capture.js';
+import { openComputerUse } from './computer-use.js';
 
 export interface Composition {
   readonly database: DatabaseComposition;

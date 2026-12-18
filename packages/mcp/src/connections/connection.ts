@@ -5,7 +5,7 @@ import type { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/cl
 import type { McpServerConfig } from '../types.js';
 import { isInternalEnvironmentVariable } from '@ema-agent/sandbox/commandEnvironment';
 import { McpConnectionError, McpTimeoutError } from '../errors.js';
-import { linkedAbortController, waitForPromise, withTimeout } from './requestControl.js';
+import { linkedAbortController, waitForPromise, withTimeout } from './request-control.js';
 
 const CLIENT_NAME    = 'ema-agent';
 const CLIENT_VERSION = '1.0.0';

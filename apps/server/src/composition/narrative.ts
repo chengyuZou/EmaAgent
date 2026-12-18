@@ -13,7 +13,7 @@ import type { SettingsStore } from '@ema-agent/settings';
 import { NarrativeChunksRepo, NarrativeGraphRepo, type Database } from '@ema-agent/storage';
 import type { ToolUseContext } from '@ema-agent/tools';
 import type { UsageRecorder, UsageRecordStatus } from '@ema-agent/usage';
-import { narrativeQueryModeSetting } from '../settings/narrativeSetting.js';
+import { narrativeQueryModeSetting } from '../settings/narrative-setting.js';
 
 // 周目判断和提词各自使用此请求预算, 不把模型的最大输出容量当作本次预算.
 const NARRATIVE_MAX_OUTPUT_TOKENS = 8_192;

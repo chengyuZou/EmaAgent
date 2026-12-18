@@ -7,7 +7,7 @@ import { buildMcpBuiltTool, discoverServerTools } from '../src/tools/discovery.j
 import {
   MAX_MCP_TOOLS_PER_SERVER,
   MAX_MCP_TOOL_SCHEMA_BYTES,
-} from '../src/tools/toolSchemaLimits.js';
+} from '../src/tools/tool-schema-limits.js';
 
 const PERMISSION_CONTEXT: PermissionContext = {
   mode: 'default',

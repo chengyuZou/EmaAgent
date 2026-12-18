@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { SandboxExecBackend } from '../src/backends/sandboxExec.js';
+import { SandboxExecBackend } from '../src/backends/sandbox-exec.js';
 import { buildBubblewrapCommand } from '../src/backends/bubblewrap.js';
 import { UnisolatedBackend } from '../src/backends/unisolated.js';
 import type { SandboxConfig, ShellSpec } from '../src/types.js';

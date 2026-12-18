@@ -1,6 +1,6 @@
 import { ZodError } from 'zod';
 import type { ToolOrigin } from './definition/tool.js';
-import type { ToolExecutionStatus } from './execution/toolExecutionState.js';
+import type { ToolExecutionStatus } from './execution/tool-execution-state.js';
 
 export class ToolRegistryError extends Error {
   constructor(message: string) {

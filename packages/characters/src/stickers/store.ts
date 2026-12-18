@@ -11,7 +11,7 @@ import {
   CharacterResourceValidationError,
 } from '../errors.js';
 import type { CharacterSticker, CharacterStickerPatch } from './types.js';
-import { buildStickerPrompt } from './stickerPrompt.js';
+import { buildStickerPrompt } from './sticker-prompt.js';
 import { CHARACTER_STICKER_PROMPT_MAX_CHARS } from './limits.js';
 
 function fromRow(row: CharacterStickerRow): CharacterSticker {

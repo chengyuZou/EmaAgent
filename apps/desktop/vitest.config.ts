@@ -16,18 +16,18 @@ export default defineConfig({
       '@ema-agent/sandbox/settings': resolve(__dirname, '../../packages/sandbox/src/settings.ts'),
       '@ema-agent/vishot-capture/settings': resolve(__dirname, '../../packages/vishot-capture/src/settings.ts'),
       '@ema-agent/tools/background/settings': resolve(__dirname, '../../packages/tools/src/background/settings.ts'),
-      '@ema-agent/mcp/serverName': resolve(__dirname, '../../packages/mcp/src/serverName.ts'),
+      '@ema-agent/mcp/serverName': resolve(__dirname, '../../packages/mcp/src/server-name.ts'),
       '@lemonneko/crop-empty-pixels': resolve(
         __dirname,
         'node_modules/@lemonneko/crop-empty-pixels/dist/index.js',
       ),
-      '@ema-agent/server/settings/wallpaperCatalog.js': resolve(
+      '@ema-agent/server/settings/wallpaper-catalog.js': resolve(
         __dirname,
-        '../server/src/settings/wallpaperCatalog.ts',
+        '../server/src/settings/wallpaper-catalog.ts',
       ),
-      '@ema-agent/server/settings/themeCatalog.js': resolve(
+      '@ema-agent/server/settings/theme-catalog.js': resolve(
         __dirname,
-        '../server/src/settings/themeCatalog.ts',
+        '../server/src/settings/theme-catalog.ts',
       ),
       '@ema-agent/server/settings': resolve(__dirname, '../server/src/settings/definitions.ts'),
     },

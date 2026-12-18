@@ -14,7 +14,7 @@ import { retrieveHybrid } from './retrieval/hybrid.js';
 import { retrieveLocal } from './retrieval/local.js';
 import { mergeAlternating } from './retrieval/merge.js';
 import { retrieveMix } from './retrieval/mix.js';
-import { retrieveSourceChunks } from './retrieval/sourceChunks.js';
+import { retrieveSourceChunks } from './retrieval/source-chunks.js';
 
 /** 返回当前模式实际消费的编码文本. query 用于直接块搜索和图来源选块, 关键词用于实体/关系搜索. */
 export function collectEmbeddingTexts(

@@ -1,11 +1,11 @@
-export { SubagentExecutor } from './subagentExecutor.js';
+export { SubagentExecutor } from './subagent-executor.js';
 export type {
   PrepareSubagent,
   PrepareSubagentInput,
   StartSubagent,
-} from './subagentExecutor.js';
-export { SubagentStore } from './subagents/subagentStore.js';
-export { SubagentMessagesStore } from './subagents/subagentMessagesStore.js';
+} from './subagent-executor.js';
+export { SubagentStore } from './subagents/subagent-store.js';
+export { SubagentMessagesStore } from './subagents/subagent-messages-store.js';
 export type {
   Subagent,
   SubagentCompletion,
@@ -17,7 +17,7 @@ export type {
   ForkParentMessage,
   ForkParentMessages,
 } from './subagents/types.js';
-export { runAgentLoop } from './agentLoop.js';
+export { runAgentLoop } from './agent-loop.js';
 export type {
   AgentLoopEvent,
   SubagentEvent,
@@ -26,7 +26,7 @@ export type {
   AgentLoopPhase,
   AgentLoopState,
   AgentLoopStopReason,
-} from './agentLoopState.js';
+} from './agent-loop-state.js';
 export type {
   AgentLoopInput,
   PreparedAgentIteration,
@@ -43,4 +43,4 @@ export {
 } from './settings.js';
 export type { AgentSettings } from './settings.js';
 
-export { ModelMessageIds } from './modelMessageIds.js';
+export { ModelMessageIds } from './model-message-ids.js';

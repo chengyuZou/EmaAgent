@@ -1,8 +1,8 @@
 import type { ToolResultContentPart } from '@ema-agent/llm';
 import type { ToolPermissionCheck } from '@ema-agent/permission';
 import type { z } from 'zod';
-import type { ToolInvocation } from './toolInvocation.js';
-import type { ToolUseContext } from '../interface/toolUseContext.js';
+import type { ToolInvocation } from './tool-invocation.js';
+import type { ToolUseContext } from '../interface/tool-use-context.js';
 
 /** 工具实现的可信来源;MCP 身份始终使用 Server 返回的原始名称. */
 export type ToolOrigin =

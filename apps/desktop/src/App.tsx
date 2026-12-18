@@ -6,10 +6,10 @@ import {
   StageFailure,
   StageLoading,
   type ActiveLive2DStage,
-} from './stage/CharacterStage.js';
-import { FloatingDock } from './stage/FloatingDock.js';
-import { StageVoiceInput } from './stage/voiceInput/StageVoiceInput.js';
-import { mountSystemEvents } from './lib/events/systemSse.js';
+} from './stage/character-stage.js';
+import { FloatingDock } from './stage/floating-dock.js';
+import { StageVoiceInput } from './stage/voice-input/stage-voice-input.js';
+import { mountSystemEvents } from './lib/events/system-sse.js';
 import { useCharacterStore } from './stores/character.js';
 import { useServerStore } from './stores/server.js';
 import { useSettingsSync } from './stores/settings-sync.js';
@@ -17,9 +17,9 @@ import { useThemeSync } from './stores/theme.js';
 import type { ServerStatus } from './stores/server.js';
 import { charactersApi } from './api/characters.js';
 import { useWindowSuspension } from './hooks/use-window-suspension.js';
-import { tauriBridge } from './lib/tauri/tauriBridge.js';
-import { subscribeSystemEvent } from './lib/events/systemEventDispatcher.js';
-import { resolveConfiguredEventNotification } from './lib/notifications/eventNotifications.js';
+import { tauriBridge } from './lib/tauri/tauri-bridge.js';
+import { subscribeSystemEvent } from './lib/events/system-event-dispatcher.js';
+import { resolveConfiguredEventNotification } from './lib/notifications/event-notifications.js';
 import { showToast } from './lib/notifications/toast.js';
 import { handleCharacterSystemEvent } from './stores/character.js';
 import { handleSettingsSystemEvent, useSettingsStore } from './stores/settings.js';

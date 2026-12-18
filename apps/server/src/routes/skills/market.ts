@@ -9,7 +9,7 @@ import {
   type SkillRegistry,
 } from '@ema-agent/skills';
 import { jsonBody, queryValidator } from '../validate.js';
-import type { AppEvent } from '../../application/appEvents.js';
+import type { AppEvent } from '../../application/app-events.js';
 
 export interface SkillMarketRouteDeps {
   readonly market: MarketService;

@@ -3,9 +3,9 @@ import type {
   TTSConnection,
   TTSProtocolImplementation,
 } from '../../types.js';
-import { synthesizeCosyVoice } from './cosyVoice.js';
-import { synthesizeQwenTTS } from './qwenTts.js';
-import { enrollDashscopeVoice } from './voiceEnrollment.js';
+import { synthesizeCosyVoice } from './cosy-voice.js';
+import { synthesizeQwenTTS } from './qwen-tts.js';
+import { enrollDashscopeVoice } from './voice-enrollment.js';
 
 type DashscopeTTSFamily = 'cosyvoice' | 'qwen-tts';
 

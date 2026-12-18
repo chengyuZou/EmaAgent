@@ -1,5 +1,5 @@
-export { ComputerUse, type ComputerCallKind, type ComputerUseState } from './computerUse.js';
-export { NativeComputerProcess, resolveComputerExecutable } from './nativeProcess.js';
+export { ComputerUse, type ComputerCallKind, type ComputerUseState } from './computer-use.js';
+export { NativeComputerProcess, resolveComputerExecutable } from './native-process.js';
 export { ComputerUseError } from './errors.js';
 export {
   computerActionSchema,

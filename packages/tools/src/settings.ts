@@ -1,7 +1,7 @@
 import type { SettingsStore } from '@ema-agent/settings';
 import { defineSetting } from '@ema-agent/settings/definition';
 import { z } from 'zod';
-import { BuiltinTools } from './identity/builtinTools.js';
+import { BuiltinTools } from './identity/builtin-tools.js';
 
 /** 提问通道的稳定 id: 永远不可禁用(禁用会切断人与模型的确认通道).
  *  身份来自框架层单一事实源 BuiltinToolIdentity, 不与工具实现包重复. */

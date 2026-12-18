@@ -10,11 +10,11 @@ import { disabledToolsSetting } from '@ema-agent/tools/settings';
 import { maxConcurrentBackgroundSetting, maxRuntimeHoursBackgroundSetting, minAvailableMemorySetting } from '@ema-agent/tools/background/settings';
 import { commandEnvironmentSetting, sandboxNetworkSetting } from '@ema-agent/sandbox/settings';
 import { vishotCaptureEnabledSetting, vishotCaptureIntervalSecondsSetting } from '@ema-agent/vishot-capture/settings';
-import { eventDisplaySetting } from './eventDisplaySetting.js';
-import { narrativeQueryModeSetting } from './narrativeSetting.js';
-import { terminalShellExecutableSetting } from './terminalSetting.js';
-import { themeSetting } from './themeSetting.js';
-import { wallpaperSetting } from './wallpaperSetting.js';
+import { eventDisplaySetting } from './event-display-setting.js';
+import { narrativeQueryModeSetting } from './narrative-setting.js';
+import { terminalShellExecutableSetting } from './terminal-setting.js';
+import { themeSetting } from './theme-setting.js';
+import { wallpaperSetting } from './wallpaper-setting.js';
 
 export type { SettingDefinition } from '@ema-agent/settings/definition';
 export { maxIterationsSetting, maxConcurrentSubagentsSetting } from '@ema-agent/agent/settings';

@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { tauriBridge } from '../lib/tauri/tauriBridge.js';
+import { tauriBridge } from '../lib/tauri/tauri-bridge.js';
 import { systemApi } from '../api/system.js';
 
 

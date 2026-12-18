@@ -1,7 +1,7 @@
 import { SettingsStore } from '@ema-agent/settings';
 import { SettingsRepo, type Database } from '@ema-agent/storage';
 import { SETTINGS_DEFINITIONS, SETTINGS_GROUPS } from '../settings/definitions.js';
-import { WallpaperImages } from '../settings/wallpaperImages.js';
+import { WallpaperImages } from '../settings/wallpaper-images.js';
 import { wallpapersDir } from '../platform/paths.js';
 
 export interface SettingsComposition {

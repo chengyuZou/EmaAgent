@@ -1,4 +1,4 @@
-export { GoalStore } from './goalStore.js';
+export { GoalStore } from './goal-store.js';
 export { GoalError } from './error.js';
 export type { GoalErrorCode } from './error.js';
 export type { Goal, GoalSummary, GoalIdentity, GoalStatus, GoalReason } from './types.js';

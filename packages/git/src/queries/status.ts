@@ -1,4 +1,4 @@
-import { runGit } from '../gitProcess.js';
+import { runGit } from '../git-process.js';
 
 export async function listUntrackedFiles(
   repoRoot: string,

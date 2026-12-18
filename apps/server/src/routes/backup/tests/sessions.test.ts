@@ -9,7 +9,7 @@ import { serve } from '@hono/node-server';
 import { SessionBackup } from '@ema-agent/backup';
 import { Database, SessionBackupReader, SessionBackupRestorer } from '@ema-agent/storage';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { requestBudgetMiddleware, resolveRequestBudget } from '../../../platform/requestBudget.js';
+import { requestBudgetMiddleware, resolveRequestBudget } from '../../../platform/request-budget.js';
 import { sessionBackupRoute } from '../sessions.js';
 
 let root: string;

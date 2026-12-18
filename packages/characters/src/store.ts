@@ -24,9 +24,9 @@ import { CharacterVoiceSampleStore } from './voice/store.js';
 import { CharacterMutations } from './resources/characterMutations.js';
 import { CharacterResourcePaths, physicalName } from './resources/resourcePaths.js';
 import { removeDirectoryIfPresent } from './resources/resourceFiles.js';
-import { assertPersonaPrompt } from './characterPrompt.js';
+import { assertPersonaPrompt } from './character-prompt.js';
 import { BUILTIN_CHARACTERS, EMA_CHARACTER_NAME } from './seed/index.js';
-import { live2dDirectoryByteSizeSync } from './live2d/live2dFiles.js';
+import { live2dDirectoryByteSizeSync } from './live2d/live2d-files.js';
 import {
   CharacterDirectoryConflictError,
   CharacterInputInvalidError,

@@ -1,7 +1,7 @@
 import type { LLMTool, Message } from '@ema-agent/llm';
 import type { PromptBlock } from '@ema-agent/prompts';
 import type { ToolPool } from '@ema-agent/tools';
-import type { ContextUsageEstimate } from './contextUsage.js';
+import type { ContextUsageEstimate } from './context-usage.js';
 
 export interface AssembleContextInput {
   /** 静态与动态 Prompt 块, 按数组顺序发送并保留块自身的缓存标记. */

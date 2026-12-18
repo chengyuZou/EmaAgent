@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useSettingsStore } from './settings.js';
-import { tauriBridge } from '../lib/tauri/tauriBridge.js';
+import { tauriBridge } from '../lib/tauri/tauri-bridge.js';
 
 export function useSettingsSync(serverReady: boolean): void {
   useEffect(() => {

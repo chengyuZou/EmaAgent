@@ -18,7 +18,7 @@ import {
 } from '@ema-agent/skills';
 import type { SettingsStore } from '@ema-agent/settings';
 import { jsonBody, queryValidator } from '../validate.js';
-import type { AppEvent } from '../../application/appEvents.js';
+import type { AppEvent } from '../../application/app-events.js';
 
 export interface SkillListRouteDeps {
   readonly skills: Pick<SkillRegistry, 'list' | 'getByPath' | 'refreshCore' | 'refreshProjectFolders'>;

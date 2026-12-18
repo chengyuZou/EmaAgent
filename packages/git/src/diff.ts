@@ -4,8 +4,8 @@ import {
   GitOutputTooLargeError,
   toGitQueryFailure,
 } from './errors.js';
-import { runGit } from './gitProcess.js';
-import { findRepoRoot } from './repoDetection.js';
+import { runGit } from './git-process.js';
+import { findRepoRoot } from './repo-detection.js';
 import { listUntrackedFiles } from './queries/status.js';
 import type { GitCompareResult, GitDiffScope, GitWorkspaceDiffResult } from './types.js';
 

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import { Readable } from 'node:stream';
 import { Hono } from 'hono';
 import { z } from 'zod';
-import type { WallpaperImages } from '../../settings/wallpaperImages.js';
+import type { WallpaperImages } from '../../settings/wallpaper-images.js';
 import { jsonBody } from '../validate.js';
 
 export interface WallpaperRouteDeps {

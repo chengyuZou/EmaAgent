@@ -1,5 +1,5 @@
 import { Hono } from 'hono';
-import type { AppEvents } from '../../application/appEvents.js';
+import type { AppEvents } from '../../application/app-events.js';
 
 export const systemEventsRoute = (events: AppEvents) =>
   new Hono().get('/events', context => {

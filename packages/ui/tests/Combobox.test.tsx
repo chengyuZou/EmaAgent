@@ -9,9 +9,9 @@ import {
   lastEnabledIndex,
   nextEnabledIndex,
   type ComboboxOption,
-} from '../src/components/Combobox.js';
+} from '../src/components/combobox.js';
 
-vi.mock('../src/components/Popover.js', () => ({
+vi.mock('../src/components/popover.js', () => ({
   Popover: ({
     trigger,
     children,

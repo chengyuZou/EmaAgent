@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { Database } from '../../src/database/database.js';
 import { SubagentMessagesRepo } from '../../src/repos/data/subagent-messages.js';
 import { SubagentsRepo } from '../../src/repos/data/subagents.js';
-import { SubagentRunsRepo } from '../../src/repos/data/subagentRuns.js';
+import { SubagentRunsRepo } from '../../src/repos/data/subagent-runs.js';
 import { createTestDatabase, type TestDatabase } from '../helpers/create-test-database.js';
 
 describe('Subagent 身份与 Run', () => {

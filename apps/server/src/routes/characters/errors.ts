@@ -9,7 +9,7 @@ import {
   CharacterResourceValidationError,
   CharacterStateInvalidError,
 } from '@ema-agent/characters';
-import { CharacterLastDeleteError, CharacterWorkRunningError } from '../../application/changeCharacter.js';
+import { CharacterLastDeleteError, CharacterWorkRunningError } from '../../application/change-character.js';
 
 export function characterError(context: Context, error: unknown) {
   if (error instanceof CharacterNotFoundError || error instanceof CharacterResourceNotFoundError) {

@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { SettingsTabId } from '../settings/SettingsPanel.js';
+import type { SettingsTabId } from '../settings/settings-panel.js';
 
 export enum MainView {
   Chat = 'chat',

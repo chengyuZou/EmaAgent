@@ -1,0 +1,338 @@
+import type {
+  AssistantBlock,
+  ContentPart,
+  LLMGenerationSource,
+  Message as ModelMessage,
+  ToolResultContentPart,
+  UserBlock,
+} from '@ema-agent/llm';
+import type {
+  AttachmentBlock,
+  Message,
+  SkillReferenceBlock,
+} from '@ema-agent/session';
+import {
+  buildAttachmentMessages,
+  type BuildAttachmentMessagesOptions,
+} from './build-attachment-messages.js';
+
+export interface ProjectedMessage {
+  readonly messageId: string;
+  readonly message: ModelMessage;
+}
+
+export async function projectMessages<T extends Message>(
+  sessionMessages: readonly T[],
+  resolveGenerationSource: (message: T) => LLMGenerationSource | undefined,
+  attachmentOptions: BuildAttachmentMessagesOptions,
+): Promise<ProjectedMessage[]> {
+  const projectedMessages: ProjectedMessage[] = [];
+  const pairedToolIds = collectPairedToolIds(sessionMessages);
+
+  for (const message of sessionMessages) {
+    if (message.role === 'user') {
+      if (typeof message.blocks === 'string') {
+        if (message.blocks.trim()) {
+          projectedMessages.push({ messageId: message.id, message: { role: 'user', content: message.blocks } });
+        }
+        continue;
+      }
+      if (Array.isArray(message.blocks)) {
+        const content: UserBlock[] = [];
+        for (const block of message.blocks) {
+          const projected = await buildUserBlocks(block, pairedToolIds, attachmentOptions);
+          if (projected) content.push(...projected);
+        }
+        if (content.length > 0) {
+          projectedMessages.push({ messageId: message.id, message: { role: 'user', content } });
+        }
+      }
+      continue;
+    }
+
+    // 中断回复保留在界面历史中, 但不能作为已完成的回复发给模型.
+    if (!message.interrupted && Array.isArray(message.blocks)) {
+      const content = message.blocks
+        .map((block) => buildAssistantBlock(block, pairedToolIds))
+        .filter((block): block is AssistantBlock => block !== undefined);
+      if (content.length > 0) {
+        const generatedBy = resolveGenerationSource(message);
+        projectedMessages.push({
+          messageId: message.id,
+          message: {
+            role: 'assistant',
+            content,
+            ...(generatedBy ? { generatedBy } : {}),
+          },
+        });
+      }
+    }
+  }
+
+  return projectedMessages;
+}
+
+function buildAssistantBlock(
+  block: unknown,
+  pairedToolIds: ReadonlySet<string>,
+): AssistantBlock | undefined {
+  if (!block || typeof block !== 'object') return undefined;
+  const candidate = block as {
+    type?: unknown;
+    text?: unknown;
+    thinking?: unknown;
+    id?: unknown;
+    name?: unknown;
+    args?: unknown;
+  };
+  if (candidate.type === 'text' && typeof candidate.text === 'string' && candidate.text.trim()) {
+    return { type: 'text', text: candidate.text };
+  }
+  // 保留原生推理块和签名, 由 Adapter 根据 generatedBy 判断能否重放.
+  if (
+    candidate.type === 'thinking'
+    && typeof candidate.thinking === 'string'
+    && candidate.thinking.trim()
+  ) {
+    const signature = (block as { signature?: unknown }).signature;
+    return {
+      type: 'thinking',
+      thinking: candidate.thinking,
+      ...(typeof signature === 'string' && signature.length > 0 ? { signature } : {}),
+    };
+  }
+  if (
+    candidate.type === 'reasoning'
+    && typeof candidate.id === 'string'
+    && candidate.id.length > 0
+  ) {
+    const summaryText = (block as { summaryText?: unknown }).summaryText;
+    const encryptedContent = (block as { encryptedContent?: unknown }).encryptedContent;
+    return {
+      type: 'reasoning',
+      id: candidate.id,
+      ...(typeof summaryText === 'string' && summaryText.length > 0 ? { summaryText } : {}),
+      ...(typeof encryptedContent === 'string' && encryptedContent.length > 0
+        ? { encryptedContent }
+        : {}),
+    };
+  }
+  if (
+    candidate.type === 'gemini_thought'
+    && typeof candidate.text === 'string'
+    && candidate.text.trim()
+  ) {
+    const thoughtSignature = (block as { thoughtSignature?: unknown }).thoughtSignature;
+    return {
+      type: 'gemini_thought',
+      text: candidate.text,
+      ...(typeof thoughtSignature === 'string' && thoughtSignature.length > 0
+        ? { thoughtSignature }
+        : {}),
+    };
+  }
+  // 未完成或重复的工具调用不能进入下一次请求.
+  if (
+    candidate.type === 'tool_use'
+    && typeof candidate.id === 'string'
+    && typeof candidate.name === 'string'
+    && pairedToolIds.has(candidate.id)
+  ) {
+    return {
+      type: 'tool_use',
+      id: candidate.id,
+      name: candidate.name,
+      args: candidate.args,
+    };
+  }
+  return undefined;
+}
+
+async function buildUserBlocks(
+  block: unknown,
+  pairedToolIds: ReadonlySet<string>,
+  attachmentOptions: BuildAttachmentMessagesOptions,
+): Promise<UserBlock[] | undefined> {
+  if (block && typeof block === 'object') {
+    const candidate = block as {
+      type?: unknown;
+      toolCallId?: unknown;
+      content?: unknown;
+      isError?: unknown;
+    };
+    if (candidate.type === 'tool_result') {
+      if (typeof candidate.toolCallId !== 'string' || !pairedToolIds.has(candidate.toolCallId)) {
+        return undefined;
+      }
+      let content: string | ToolResultContentPart[] | undefined;
+      if (typeof candidate.content === 'string') {
+        content = candidate.content;
+      } else if (Array.isArray(candidate.content)) {
+        content = candidate.content
+          .map(buildToolResultContentPart)
+          .filter((part): part is ToolResultContentPart => part !== undefined);
+      }
+      if (content === undefined) return undefined;
+      return [{
+        type: 'tool_result',
+        toolCallId: candidate.toolCallId,
+        content,
+        ...(typeof candidate.isError === 'boolean' ? { isError: candidate.isError } : {}),
+      }];
+    }
+    if (
+      candidate.type === 'image_reference'
+      || candidate.type === 'pasted_text_reference'
+      || candidate.type === 'file_reference'
+    ) {
+      // 附件字段已由 Session 的消息解析检查, 这里只转换模型输入.
+      return buildAttachmentMessages(block as AttachmentBlock, attachmentOptions);
+    }
+    if (candidate.type === 'skill_reference') {
+      const reference = block as Partial<SkillReferenceBlock>;
+      if (typeof reference.name !== 'string' || typeof reference.path !== 'string') {
+        return undefined;
+      }
+      return [{
+        type: 'text',
+        text: renderSkillReferenceForModel(reference as SkillReferenceBlock),
+      }];
+    }
+  }
+  const part = buildContentPart(block);
+  return part === undefined ? undefined : [part];
+}
+
+/**
+ * 当前输入与历史重放只记录用户当时的选择.
+ * Skill 是否可加载由本次 ToolPool 判断, 历史引用不保证技能仍存在或启用.
+ */
+export function renderSkillReferenceForModel(reference: SkillReferenceBlock): string {
+  return [
+    `[用户选择的 Skill: ${reference.name} (${reference.path})]`,
+    '这是用户的选择记录. 若该技能当前可用, 可调用 Skill 工具加载它的完整指令; 若已被删除或禁用, Skill 工具会返回不可用, 忽略即可.',
+  ].join('\n');
+}
+
+function buildToolResultContentPart(block: unknown): ToolResultContentPart | undefined {
+  const projected = buildContentPart(block);
+  if (!projected) return undefined;
+  return projected.type === 'text'
+    || projected.type === 'image_data'
+    || projected.type === 'image_url'
+    ? projected
+    : undefined;
+}
+
+/**
+ * 只接受调用和结果各出现一次, 且调用在前的工具 ID.
+ */
+function collectPairedToolIds(sessionMessages: readonly Message[]): ReadonlySet<string> {
+  const calls = new Map<string, { count: number; position: number }>();
+  const results = new Map<string, { count: number; position: number }>();
+  let position = 0;
+
+  for (const message of sessionMessages) {
+    if (!Array.isArray(message.blocks)) continue;
+    for (const block of message.blocks) {
+      position += 1;
+      if (!block || typeof block !== 'object') continue;
+      const candidate = block as { type?: unknown; id?: unknown; toolCallId?: unknown };
+      if (
+        message.role === 'assistant'
+        && !message.interrupted
+        && candidate.type === 'tool_use'
+        && typeof candidate.id === 'string'
+      ) {
+        recordOccurrence(calls, candidate.id, position);
+      }
+      if (
+        message.role === 'user'
+        && candidate.type === 'tool_result'
+        && typeof candidate.toolCallId === 'string'
+      ) {
+        recordOccurrence(results, candidate.toolCallId, position);
+      }
+    }
+  }
+
+  return new Set([...calls].flatMap(([id, call]) => {
+    const result = results.get(id);
+    return call.count === 1 && result?.count === 1 && call.position < result.position ? [id] : [];
+  }));
+}
+
+function recordOccurrence(
+  target: Map<string, { count: number; position: number }>,
+  id: string,
+  position: number,
+): void {
+  const existing = target.get(id);
+  target.set(id, {
+    count: (existing?.count ?? 0) + 1,
+    position: existing?.position ?? position,
+  });
+}
+
+function buildContentPart(block: unknown): ContentPart | undefined {
+  if (!block || typeof block !== 'object') return undefined;
+  const part = block as Record<string, unknown>;
+
+  switch (part.type) {
+    case 'text':
+      return typeof part.text === 'string' && part.text.trim()
+        ? { type: 'text', text: part.text }
+        : undefined;
+    case 'image_url':
+      return typeof part.url === 'string'
+        ? optionalImageFields({ type: 'image_url', url: part.url }, part)
+        : undefined;
+    case 'image_data':
+      return typeof part.data === 'string' && typeof part.mimeType === 'string'
+        ? optionalImageFields({ type: 'image_data', data: part.data, mimeType: part.mimeType }, part)
+        : undefined;
+    case 'audio_data':
+      return typeof part.data === 'string' && typeof part.mimeType === 'string'
+        ? {
+            type: 'audio_data',
+            data: part.data,
+            mimeType: part.mimeType,
+            ...(typeof part.name === 'string' ? { name: part.name } : {}),
+            ...(typeof part.durationMs === 'number' ? { durationMs: part.durationMs } : {}),
+          }
+        : undefined;
+    case 'file_data':
+      return typeof part.data === 'string' && typeof part.mimeType === 'string'
+        ? optionalFileFields({ type: 'file_data', data: part.data, mimeType: part.mimeType }, part)
+        : undefined;
+    case 'file_url':
+      return typeof part.url === 'string' && typeof part.mimeType === 'string'
+        ? optionalFileFields({ type: 'file_url', url: part.url, mimeType: part.mimeType }, part)
+        : undefined;
+    default:
+      return undefined;
+  }
+}
+
+function optionalImageFields<T extends Extract<ContentPart, { type: 'image_url' | 'image_data' }>>(
+  base: T,
+  source: Record<string, unknown>,
+): T {
+  return {
+    ...base,
+    ...(typeof source.name === 'string' ? { name: source.name } : {}),
+    ...(typeof source.width === 'number' ? { width: source.width } : {}),
+    ...(typeof source.height === 'number' ? { height: source.height } : {}),
+  };
+}
+
+function optionalFileFields<T extends Extract<ContentPart, { type: 'file_data' | 'file_url' }>>(
+  base: T,
+  source: Record<string, unknown>,
+): T {
+  return {
+    ...base,
+    ...(typeof source.filename === 'string' ? { filename: source.filename } : {}),
+    ...(typeof source.pageCount === 'number' ? { pageCount: source.pageCount } : {}),
+  };
+}

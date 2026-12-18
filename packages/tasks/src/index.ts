@@ -1,6 +1,6 @@
-export { TaskStore } from './taskStore.js';
+export { TaskStore } from './task-store.js';
 export type { TaskEvent } from './events.js';
-export { formatTaskContextReminder } from './taskContext.js';
+export { formatTaskContextReminder } from './task-context.js';
 export type {
   Task,
   TaskCreateInput,

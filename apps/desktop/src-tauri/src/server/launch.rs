@@ -24,6 +24,7 @@ pub fn resolve_server_launch(app: &AppHandle) -> Result<ChildLaunch, String> {
         });
     }
 
+    // TODO: 这一部分可以完全删掉
     if let Ok(path) = std::env::var("EMA_SERVER_EXECUTABLE") {
         let resource_dir = app
             .path()

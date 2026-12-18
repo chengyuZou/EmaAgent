@@ -1,4 +1,4 @@
-export { createCompact } from './compactMessages.js';
+export { createCompact } from './compact-messages.js';
 export { compactTokenLimit } from './budget.js';
 export {
   COMPACT_GROUP,

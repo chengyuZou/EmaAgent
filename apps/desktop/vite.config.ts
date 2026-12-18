@@ -89,11 +89,11 @@ export default defineConfig({
       { find: '@ema-agent/live2d-react', replacement: resolve(__dirname, '../../packages/live2d-react/src/index.ts') },
       { find: '@ema-agent/characters/stickers', replacement: resolve(__dirname, '../../packages/characters/src/stickers/index.ts') },
       // 角色名单和 MCP 服务名校验是纯函数, 浏览器不加载包含 Node 实现的根入口.
-      { find: '@ema-agent/narrative/isWitchTrialCharacter', replacement: resolve(__dirname, '../../packages/narrative/src/isWitchTrialCharacter.ts') },
-      { find: /^@ema-agent\/mcp\/serverName$/, replacement: resolve(__dirname, '../../packages/mcp/src/serverName.ts') },
+      { find: '@ema-agent/narrative/isWitchTrialCharacter', replacement: resolve(__dirname, '../../packages/narrative/src/is-witch-trial-character.ts') },
+      { find: /^@ema-agent\/mcp\/serverName$/, replacement: resolve(__dirname, '../../packages/mcp/src/server-name.ts') },
       // 两份外观常量没有 Node 依赖, 前后端共用键名和默认值.
-      { find: '@ema-agent/server/settings/themeCatalog.js', replacement: resolve(__dirname, '../../apps/server/src/settings/themeCatalog.ts') },
-      { find: '@ema-agent/server/settings/wallpaperCatalog.js', replacement: resolve(__dirname, '../../apps/server/src/settings/wallpaperCatalog.ts') },
+      { find: '@ema-agent/server/settings/theme-catalog.js', replacement: resolve(__dirname, '../server/src/settings/theme-catalog.ts') },
+      { find: '@ema-agent/server/settings/wallpaper-catalog.js', replacement: resolve(__dirname, '../server/src/settings/wallpaper-catalog.ts') },
     ],
   },
 

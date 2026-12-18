@@ -11,7 +11,9 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "rimraf dist && tsc -p tsconfig.json",
     "dev": "tsc -p tsconfig.json --watch",
@@ -19,8 +21,7 @@
     "test": "vitest run --passWithNoTests --maxWorkers=1 --minWorkers=1",
     "clean": "rimraf dist"
   },
-  "dependencies": {
-  },
+  "dependencies": {},
   "devDependencies": {
     "@types/node": "^20.0.0",
     "rimraf": "^5.0.0",

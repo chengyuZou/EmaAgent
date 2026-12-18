@@ -1,5 +1,5 @@
 import { GitCommandError } from '../errors.js';
-import { runGit } from '../gitProcess.js';
+import { runGit } from '../git-process.js';
 import type { GitCommits } from '../types.js';
 
 export async function queryRecentCommits(

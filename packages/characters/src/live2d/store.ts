@@ -16,8 +16,8 @@ import type {
   Live2dConfiguration,
   Live2dMappings,
 } from './types.js';
-import { readLive2dModelResources } from './live2dModelResources.js';
-import { assertLive2dMappings } from './live2dMappings.js';
+import { readLive2dModelResources } from './live2d-model-resources.js';
+import { assertLive2dMappings } from './live2d-mappings.js';
 import {
   createLive2dArchiveStream,
   exportLive2dZip,
@@ -26,7 +26,7 @@ import {
   importLive2dFiles,
   live2dDirectoryByteSizeSync,
   type ImportedLive2dFiles,
-} from './live2dFiles.js';
+} from './live2d-files.js';
 
 interface PreparedLive2dImportEntry {
   readonly characterName: string;

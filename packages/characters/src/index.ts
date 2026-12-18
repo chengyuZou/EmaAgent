@@ -56,7 +56,7 @@ export {
   buildCharacterPrompt,
   buildStageControlPrompt,
   characterStageVocabulary,
-} from './characterPrompt.js';
+} from './character-prompt.js';
 export type {
   CharacterSwitchedEvent,
   CharacterEvent,

@@ -1,9 +1,9 @@
 import { act } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { Dialog } from '../src/components/Dialog.js';
-import { Field } from '../src/components/Field.js';
-import { Input } from '../src/components/Input.js';
+import { Dialog } from '../src/components/dialog.js';
+import { Field } from '../src/components/field.js';
+import { Input } from '../src/components/input.js';
 
 let container: HTMLDivElement;
 let root: Root;

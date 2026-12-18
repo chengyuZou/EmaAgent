@@ -1,4 +1,3 @@
-#[path = "fileDialog.rs"]
 pub mod file_dialog;
 
 use file_dialog::{FileDialogState, SelectPathsOptions};

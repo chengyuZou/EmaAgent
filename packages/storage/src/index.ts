@@ -39,9 +39,9 @@ export type {
   MessageRowWindow,
 } from './repos/data/messages.js';
 export { CharacterRepo } from './repos/profile/character.js';
-export { CharacterLive2dModelRepo } from './repos/profile/characterLive2dModel.js';
-export { CharacterIllustrationRepo } from './repos/profile/characterIllustration.js';
-export { CharacterVoiceSampleRepo } from './repos/profile/characterVoiceSample.js';
+export { CharacterLive2dModelRepo } from './repos/profile/character-live2d-model.js';
+export { CharacterIllustrationRepo } from './repos/profile/character-illustration.js';
+export { CharacterVoiceSampleRepo } from './repos/profile/character-voice-sample.js';
 export { SettingsRepo } from './repos/profile/settings.js';
 export { UsageRecordsRepo } from './repos/data/usage-records.js';
 export { ProvidersRepo } from './repos/profile/providers.js';
@@ -54,23 +54,23 @@ export type {
   ProviderModelCountRow,
   ProviderSave,
 } from './repos/profile/providers.js';
-export { ProviderModelsRepo } from './repos/profile/providerModels.js';
-export type { ProviderModelRow } from './repos/profile/providerModels.js';
-export { ModelBindingsRepo } from './repos/profile/modelBindings.js';
-export type { ModelBindingModuleRow, ModelBindingRow } from './repos/profile/modelBindings.js';
-export { AttachmentImagesRepo } from './repos/data/attachmentImages.js';
-export type { AttachmentImageRow, AttachmentImageInsertRow } from './repos/data/attachmentImages.js';
-export { AttachmentPastedTextsRepo } from './repos/data/attachmentPastedTexts.js';
-export type { AttachmentPastedTextRow, AttachmentPastedTextInsertRow } from './repos/data/attachmentPastedTexts.js';
-export { AttachmentVisionDescriptionCachesRepo } from './repos/data/attachmentVisionDescriptionCaches.js';
-export type { AttachmentVisionDescriptionCacheRow } from './repos/data/attachmentVisionDescriptionCaches.js';
+export { ProviderModelsRepo } from './repos/profile/provider-models.js';
+export type { ProviderModelRow } from './repos/profile/provider-models.js';
+export { ModelBindingsRepo } from './repos/profile/model-bindings.js';
+export type { ModelBindingModuleRow, ModelBindingRow } from './repos/profile/model-bindings.js';
+export { AttachmentImagesRepo } from './repos/data/attachment-images.js';
+export type { AttachmentImageRow, AttachmentImageInsertRow } from './repos/data/attachment-images.js';
+export { AttachmentPastedTextsRepo } from './repos/data/attachment-pasted-texts.js';
+export type { AttachmentPastedTextRow, AttachmentPastedTextInsertRow } from './repos/data/attachment-pasted-texts.js';
+export { AttachmentVisionDescriptionCachesRepo } from './repos/data/attachment-vision-description-caches.js';
+export type { AttachmentVisionDescriptionCacheRow } from './repos/data/attachment-vision-description-caches.js';
 export { SessionStatsRepo, DataDirStatsRepo } from './repos/data/storage-stats.js';
 export {
   SessionBackupReader,
   SessionBackupRestorer,
   SessionBackupRestoreError,
-} from './repos/data/sessionBackup.js';
-export { SpeechOutputsRepo } from './repos/data/speechOutputs.js';
+} from './repos/data/session-backup.js';
+export { SpeechOutputsRepo } from './repos/data/speech-outputs.js';
 export type {
   SessionStats,
   DataDirStats,
@@ -81,22 +81,22 @@ export type {
   SessionBackupTaskRow,
   SessionBackupSpeechOutputRow,
   SessionBackupToolExecutionRow,
-} from './repos/data/sessionBackup.js';
+} from './repos/data/session-backup.js';
 export type {
   SpeechOutputInsert,
   SpeechOutputRow,
   AudioStatus,
-} from './repos/data/speechOutputs.js';
-export { SpeechSegmentsRepo } from './repos/data/speechSegments.js';
-export type { SpeechSegmentInsert, SpeechSegmentRow } from './repos/data/speechSegments.js';
+} from './repos/data/speech-outputs.js';
+export { SpeechSegmentsRepo } from './repos/data/speech-segments.js';
+export type { SpeechSegmentInsert, SpeechSegmentRow } from './repos/data/speech-segments.js';
 export { McpServersRepo }  from './repos/profile/mcp-servers.js';
 export type { McpServerRow, McpServerSettingsRow } from './repos/profile/mcp-servers.js';
-export { McpOAuthCredentialsRepo } from './repos/profile/mcpOAuthCredentials.js';
+export { McpOAuthCredentialsRepo } from './repos/profile/mcp-o-auth-credentials.js';
 export type {
   McpOAuthCredentialsRow,
   McpOAuthCredentialsUpsert,
   McpOAuthTokenUpdate,
-} from './repos/profile/mcpOAuthCredentials.js';
+} from './repos/profile/mcp-o-auth-credentials.js';
 export { McpMarketEntriesRepo } from './repos/profile/mcp-market.js';
 export type { McpMarketEntryRow, McpMarketFetchStateRow } from './repos/profile/mcp-market.js';
 export { SkillsRepo }      from './repos/profile/skills.js';
@@ -123,17 +123,17 @@ export type {
   CharacterLive2dModelInsert,
   CharacterLive2dModelRow,
   CharacterLive2dModelUpdate,
-} from './repos/profile/characterLive2dModel.js';
+} from './repos/profile/character-live2d-model.js';
 export type {
   CharacterIllustrationInsert,
   CharacterIllustrationRow,
   CharacterIllustrationUpdate,
-} from './repos/profile/characterIllustration.js';
+} from './repos/profile/character-illustration.js';
 export type {
   CharacterVoiceSampleInsert,
   CharacterVoiceSampleRow,
   CharacterVoiceSampleUpdate,
-} from './repos/profile/characterVoiceSample.js';
+} from './repos/profile/character-voice-sample.js';
 export { SettingSerializationError } from './repos/profile/settings.js';
 export type { SettingRow, SettingReadResult } from './repos/profile/settings.js';
 export type { SettingWrite } from './repos/profile/settings.js';
@@ -162,7 +162,7 @@ export type {
   WorkMemoryExtraction,
 } from './repos/data/memory.js';
 export { SubagentsRepo } from './repos/data/subagents.js';
-export { SubagentRunsRepo } from './repos/data/subagentRuns.js';
+export { SubagentRunsRepo } from './repos/data/subagent-runs.js';
 export {
   SubagentMessagesRepo,
 } from './repos/data/subagent-messages.js';
@@ -194,20 +194,20 @@ export type {
   SubagentRunPageCursor,
   SubagentRunRow,
   SubagentContextModeRow,
-} from './repos/data/subagentRuns.js';
+} from './repos/data/subagent-runs.js';
 export type {
   SubagentMessageInsert,
   SubagentMessagePage,
   SubagentMessageRow,
 } from './repos/data/subagent-messages.js';
 export { ToolExecutionsRepo } from './repos/data/tool-executions.js';
-export { BackgroundProcessesRepo } from './repos/data/backgroundProcesses.js';
+export { BackgroundProcessesRepo } from './repos/data/background-processes.js';
 export type {
   BackgroundProcessInsert,
   BackgroundProcessRow,
   BackgroundProcessStatus,
   BackgroundProcessTerminal,
-} from './repos/data/backgroundProcesses.js';
+} from './repos/data/background-processes.js';
 
-export { CharacterStickerRepo } from './repos/profile/characterSticker.js';
-export type { CharacterStickerRow } from './repos/profile/characterSticker.js';
+export { CharacterStickerRepo } from './repos/profile/character-sticker.js';
+export type { CharacterStickerRow } from './repos/profile/character-sticker.js';

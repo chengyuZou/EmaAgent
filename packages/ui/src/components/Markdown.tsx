@@ -9,10 +9,10 @@ import remarkGfm from 'remark-gfm';
 import rehypeKatex from 'rehype-katex';
 import rehypeRaw from 'rehype-raw';
 import rehypeSanitize, { defaultSchema } from 'rehype-sanitize';
-import { CodeViewer } from './codeViewer.js';
-import { HtmlBlock } from './htmlBlock.js';
-import { MermaidBlock } from './mermaidBlock.js';
-import { MarkdownLink } from './markdownLink.js';
+import { CodeViewer } from './code-viewer.js';
+import { HtmlBlock } from './html-block.js';
+import { MermaidBlock } from './mermaid-block.js';
+import { MarkdownLink } from './markdown-link.js';
 
 declare module 'unified' {
   interface Data {

@@ -1,7 +1,7 @@
-import { findRepoRoot } from './repoDetection.js';
+import { findRepoRoot } from './repo-detection.js';
 import { toGitQueryFailure } from './errors.js';
 import { queryBranch } from './queries/branch.js';
-import { queryChangeStats } from './queries/changeStats.js';
+import { queryChangeStats } from './queries/change-stats.js';
 import { listUntrackedFiles } from './queries/status.js';
 import { queryUpstream } from './queries/upstream.js';
 import { queryOriginUrl } from './queries/remote.js';

@@ -1,5 +1,5 @@
 import { GitCommandError } from '../errors.js';
-import { runGit } from '../gitProcess.js';
+import { runGit } from '../git-process.js';
 
 export async function queryUpstream(repoRoot: string): Promise<string | null> {
   try {

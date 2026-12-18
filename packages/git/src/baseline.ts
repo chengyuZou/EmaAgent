@@ -1,6 +1,6 @@
 import { StringDecoder } from 'node:string_decoder';
 import { GitCommandError, GitOutputTooLargeError } from './errors.js';
-import { runGit } from './gitProcess.js';
+import { runGit } from './git-process.js';
 import { readWorkspacePatches } from './diff.js';
 import { listUntrackedFiles } from './queries/status.js';
 

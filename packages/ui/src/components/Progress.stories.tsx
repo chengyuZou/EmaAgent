@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Progress } from './Progress.js';
+import { Progress } from './progress.js';
 
 export default { title: 'Atoms / Progress' };
 

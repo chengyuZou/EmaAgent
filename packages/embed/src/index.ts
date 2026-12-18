@@ -1,4 +1,4 @@
-export { createEmbedCall } from './embeddingModel.js';
+export { createEmbedCall } from './embedding-model.js';
 export { EmbeddingError } from './errors.js';
 export type { EmbeddingErrorCode } from './errors.js';
 export type {

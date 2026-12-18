@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { Button } from './Button.js';
-import { Markdown } from './Markdown.js';
+import { Button } from './button.js';
+import { Markdown } from './markdown.js';
 import '../../styles/index.css';
 import 'virtual:uno.css';
 

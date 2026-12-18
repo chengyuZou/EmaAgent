@@ -1,7 +1,7 @@
 
 import { describe, expect, it } from 'vitest';
 import { BubblewrapBackend } from '../src/backends/bubblewrap.js';
-import { SandboxExecBackend } from '../src/backends/sandboxExec.js';
+import { SandboxExecBackend } from '../src/backends/sandbox-exec.js';
 import type { SandboxConfig, ShellSpec } from '../src/types.js';
 
 function config(access: 'none' | 'full'): SandboxConfig {

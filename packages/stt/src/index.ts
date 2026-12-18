@@ -1,4 +1,4 @@
-export { createSTTCall } from './speechToText.js';
+export { createSTTCall } from './speech-to-text.js';
 export { isSTTError, STTError } from './errors.js';
 export type { STTErrorCode } from './errors.js';
 export type {

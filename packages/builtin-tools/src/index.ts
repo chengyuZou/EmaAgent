@@ -1,45 +1,45 @@
-import { FileReadTool } from './tools/FileReadTool/FileReadTool.js';
-import { DescribeImageTool } from './tools/DescribeImageTool/describeImageTool.js';
-import { CaptureTool } from './tools/CaptureTool/captureTool.js';
-import { ListWindowsTool } from './tools/ListWindowsTool/listWindowsTool.js';
-import { ObserveWindowTool } from './tools/ObserveWindowTool/observeWindowTool.js';
-import { ComputerActionTool } from './tools/ComputerActionTool/computerActionTool.js';
-import { ComputerEndTool } from './tools/ComputerEndTool/computerEndTool.js';
-import { FileWriteTool } from './tools/FileWriteTool/FileWriteTool.js';
-import { cleanupInterruptedFileWriteTemps } from './tools/FileWriteTool/recovery.js';
-import { FileEditTool } from './tools/FileEditTool/FileEditTool.js';
-import { GlobTool } from './tools/GlobTool/GlobTool.js';
-import { GrepTool } from './tools/GrepTool/GrepTool.js';
-import { BashTool } from './tools/BashTool/BashTool.js';
-import { PowerShellTool } from './tools/PowerShellTool/PowerShellTool.js';
-import { ProcessListTool } from './tools/ProcessListTool/ProcessListTool.js';
-import { ProcessOutputTool } from './tools/ProcessOutputTool/ProcessOutputTool.js';
-import { ProcessStopTool } from './tools/ProcessStopTool/ProcessStopTool.js';
-import { WebFetchTool } from './tools/WebFetchTool/WebFetchTool.js';
-import { WebSearchTool } from './tools/WebSearchTool/WebSearchTool.js';
-import { TodoWriteTool } from './tools/TodoWriteTool/TodoWriteTool.js';
-import { TaskCreateTool } from './tools/TaskCreateTool/TaskCreateTool.js';
-import { TaskGetTool } from './tools/TaskGetTool/TaskGetTool.js';
-import { TaskListTool } from './tools/TaskListTool/TaskListTool.js';
-import { TaskUpdateTool } from './tools/TaskUpdateTool/TaskUpdateTool.js';
-import { GoalGetTool } from './tools/GoalGetTool/GoalGetTool.js';
-import { GoalUpdateTool } from './tools/GoalUpdateTool/GoalUpdateTool.js';
-import { AskUserTool } from './tools/AskUserTool/AskUserTool.js';
-import { MemorySearchTool } from './tools/MemoryTool/MemorySearchTool.js';
-import { MemoryReadTool } from './tools/MemoryTool/MemoryReadTool.js';
-import { MemoryListTool } from './tools/MemoryTool/MemoryListTool.js';
-import { SkillTool } from './tools/SkillTool/SkillTool.js';
-import { NarrativeSearchTool } from './tools/NarrativeSearchTool/NarrativeSearchTool.js';
-import { SubagentTool } from './tools/SubagentTool/SubagentTool.js';
-import { SubagentAwaitTool } from './tools/SubagentTool/SubagentAwaitTool.js';
+import { FileReadTool } from './tools/file-read-tool/file-read-tool.js';
+import { DescribeImageTool } from './tools/describe-image-tool/describe-image-tool.js';
+import { CaptureTool } from './tools/capture-tool/capture-tool.js';
+import { ListWindowsTool } from './tools/list-windows-tool/list-windows-tool.js';
+import { ObserveWindowTool } from './tools/observe-window-tool/observe-window-tool.js';
+import { ComputerActionTool } from './tools/computer-action-tool/computer-action-tool.js';
+import { ComputerEndTool } from './tools/computer-end-tool/computer-end-tool.js';
+import { FileWriteTool } from './tools/file-write-tool/file-write-tool.js';
+import { cleanupInterruptedFileWriteTemps } from './tools/file-write-tool/recovery.js';
+import { FileEditTool } from './tools/file-edit-tool/file-edit-tool.js';
+import { GlobTool } from './tools/glob-tool/glob-tool.js';
+import { GrepTool } from './tools/grep-tool/grep-tool.js';
+import { BashTool } from './tools/bash-tool/bash-tool.js';
+import { PowerShellTool } from './tools/power-shell-tool/power-shell-tool.js';
+import { ProcessListTool } from './tools/process-list-tool/process-list-tool.js';
+import { ProcessOutputTool } from './tools/process-output-tool/process-output-tool.js';
+import { ProcessStopTool } from './tools/process-stop-tool/process-stop-tool.js';
+import { WebFetchTool } from './tools/web-fetch-tool/web-fetch-tool.js';
+import { WebSearchTool } from './tools/web-search-tool/web-search-tool.js';
+import { TodoWriteTool } from './tools/todo-write-tool/todo-write-tool.js';
+import { TaskCreateTool } from './tools/task-create-tool/task-create-tool.js';
+import { TaskGetTool } from './tools/task-get-tool/task-get-tool.js';
+import { TaskListTool } from './tools/task-list-tool/task-list-tool.js';
+import { TaskUpdateTool } from './tools/task-update-tool/task-update-tool.js';
+import { GoalGetTool } from './tools/goal-get-tool/goal-get-tool.js';
+import { GoalUpdateTool } from './tools/goal-update-tool/goal-update-tool.js';
+import { AskUserTool } from './tools/ask-user-tool/ask-user-tool.js';
+import { MemorySearchTool } from './tools/memory-tool/memory-search-tool.js';
+import { MemoryReadTool } from './tools/memory-tool/memory-read-tool.js';
+import { MemoryListTool } from './tools/memory-tool/memory-list-tool.js';
+import { SkillTool } from './tools/skill-tool/skill-tool.js';
+import { NarrativeSearchTool } from './tools/narrative-search-tool/narrative-search-tool.js';
+import { SubagentTool } from './tools/subagent-tool/subagent-tool.js';
+import { SubagentAwaitTool } from './tools/subagent-tool/subagent-await-tool.js';
 import {
   ScratchpadWriteTool,
   ScratchpadReadTool,
   ScratchpadListTool,
   ScratchpadDeleteTool,
   ScratchpadClearTool,
-} from './tools/ScratchpadTool/ScratchpadTools.js';
-import { BuiltinTools } from './BuiltinToolIdentity.js';
+} from './tools/scratchpad-tool/scratchpad-tools.js';
+import { BuiltinTools } from './builtin-tool-identity.js';
 import type { ToolRegistry, Tool } from '@ema-agent/tools';
 
 export type {
@@ -52,8 +52,8 @@ export type {
   SubagentControl,
 } from '@ema-agent/tools';
 export { contextOk, contextFail } from '@ema-agent/tools';
-export { closeWebRequests } from './tools/WebFetchTool/network/webRequests.js';
-export { configureWebDownloads } from './tools/WebFetchTool/storage/webDownloads.js';
+export { closeWebRequests } from './tools/web-fetch-tool/network/web-requests.js';
+export { configureWebDownloads } from './tools/web-fetch-tool/storage/web-downloads.js';
 
 
 export {
@@ -98,38 +98,38 @@ export {
   ScratchpadDeleteTool,
   ScratchpadClearTool,
 };
-export type { FileReadResult } from './tools/FileReadTool/FileReadTool.js';
-export type { FileWriteResult } from './tools/FileWriteTool/FileWriteTool.js';
-export type { FileEditResult } from './tools/FileEditTool/FileEditTool.js';
-export type { GlobResult } from './tools/GlobTool/GlobTool.js';
-export type { GrepResult } from './tools/GrepTool/GrepTool.js';
+export type { FileReadResult } from './tools/file-read-tool/file-read-tool.js';
+export type { FileWriteResult } from './tools/file-write-tool/file-write-tool.js';
+export type { FileEditResult } from './tools/file-edit-tool/file-edit-tool.js';
+export type { GlobResult } from './tools/glob-tool/glob-tool.js';
+export type { GrepResult } from './tools/grep-tool/grep-tool.js';
 export type {
   ShellResult,
   ShellCommandResult,
   ShellProcessReference,
   ShellProgress,
-} from './tools/shared/shellExecution.js';
-export type { ProcessListResult } from './tools/ProcessListTool/ProcessListTool.js';
-export type { ProcessOutputResult } from './tools/ProcessOutputTool/ProcessOutputTool.js';
-export type { ProcessStopResult } from './tools/ProcessStopTool/ProcessStopTool.js';
-export type { WebFetchResult } from './tools/WebFetchTool/WebFetchTool.js';
-export type { WebSearchResult, SearchResult } from './tools/WebSearchTool/WebSearchTool.js';
+} from './tools/shared/shell-execution.js';
+export type { ProcessListResult } from './tools/process-list-tool/process-list-tool.js';
+export type { ProcessOutputResult } from './tools/process-output-tool/process-output-tool.js';
+export type { ProcessStopResult } from './tools/process-stop-tool/process-stop-tool.js';
+export type { WebFetchResult } from './tools/web-fetch-tool/web-fetch-tool.js';
+export type { WebSearchResult, SearchResult } from './tools/web-search-tool/web-search-tool.js';
 export type {
   TodoItem,
   TodoWriteInput,
   TodoWriteResult,
-} from './tools/TodoWriteTool/TodoWriteTool.js';
-export type { TaskCreateResult } from './tools/TaskCreateTool/TaskCreateTool.js';
-export type { TaskGetResult } from './tools/TaskGetTool/TaskGetTool.js';
+} from './tools/todo-write-tool/todo-write-tool.js';
+export type { TaskCreateResult } from './tools/task-create-tool/task-create-tool.js';
+export type { TaskGetResult } from './tools/task-get-tool/task-get-tool.js';
 export type {
   TaskListItem,
   TaskListResult,
-} from './tools/TaskListTool/TaskListTool.js';
-export type { TaskUpdateResult } from './tools/TaskUpdateTool/TaskUpdateTool.js';
-export type { AskUserResult } from './tools/AskUserTool/AskUserTool.js';
-export type { MemoryReadToolResult } from './tools/MemoryTool/MemoryReadTool.js';
-export type { SkillToolResult } from './tools/SkillTool/SkillTool.js';
-export type { NarrativeSearchResult } from './tools/NarrativeSearchTool/NarrativeSearchTool.js';
+} from './tools/task-list-tool/task-list-tool.js';
+export type { TaskUpdateResult } from './tools/task-update-tool/task-update-tool.js';
+export type { AskUserResult } from './tools/ask-user-tool/ask-user-tool.js';
+export type { MemoryReadToolResult } from './tools/memory-tool/memory-read-tool.js';
+export type { SkillToolResult } from './tools/skill-tool/skill-tool.js';
+export type { NarrativeSearchResult } from './tools/narrative-search-tool/narrative-search-tool.js';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const ALL_BUILTIN_TOOLS: Tool<any, any, any, any>[] = [

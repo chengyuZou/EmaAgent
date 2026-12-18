@@ -556,5 +556,5 @@ pub(super) fn xml_text(value: &str, limit: usize) -> String {
 
 #[cfg(test)]
 mod tests {
-    include!("../../tests/interactionNotifications.rs");
+    include!("../../tests/interaction_notifications.rs");
 }

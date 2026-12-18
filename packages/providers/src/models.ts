@@ -1,5 +1,5 @@
 import { ProviderError } from './errors.js';
-import type { ModelsDevCatalog } from './catalog/modelsDevCatalog.js';
+import type { ModelsDevCatalog } from './catalog/models-dev-catalog.js';
 import type { ModelCapability } from './types.js';
 import {
   ModelBindingsRepo,

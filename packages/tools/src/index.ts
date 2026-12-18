@@ -1,5 +1,5 @@
-export { FileStateCache, fileChangedSinceRead } from './fileState/fileStateCache.js';
-export type { FileState } from './fileState/fileStateCache.js';
+export { FileStateCache, fileChangedSinceRead } from './file-state/file-state-cache.js';
+export type { FileState } from './file-state/file-state-cache.js';
 export type {
   Tool,
   ToolOrigin,
@@ -8,26 +8,26 @@ export type {
   ToolProgressCallback,
 } from './definition/tool.js';
 export { contextFail, contextOk } from './definition/tool.js';
-export type { ToolInvocation } from './definition/toolInvocation.js';
+export type { ToolInvocation } from './definition/tool-invocation.js';
 export type {
   Scratchpad,
   ToolUseContext,
-} from './interface/toolUseContext.js';
+} from './interface/tool-use-context.js';
 export type {
   ToolError,
   ToolExecutionEvent,
-} from './execution/toolEvents.js';
-export type { ToolResult } from './results/toolResult.js';
+} from './execution/tool-events.js';
+export type { ToolResult } from './results/tool-result.js';
 export {
   StreamingToolExecutor,
-} from './execution/streamingToolExecutor.js';
+} from './execution/streaming-tool-executor.js';
 export type {
   StreamingToolExecutorOptions,
-} from './execution/streamingToolExecutor.js';
-export { buildTool, DEFAULT_MAX_RESULT_BYTES } from './definition/buildTool.js';
-export { assembleToolPool } from './assembly/assembleToolPool.js';
-export { ToolPool } from './assembly/toolPool.js';
-export { ToolRegistry } from './assembly/toolRegistry.js';
+} from './execution/streaming-tool-executor.js';
+export { buildTool, DEFAULT_MAX_RESULT_BYTES } from './definition/build-tool.js';
+export { assembleToolPool } from './assembly/assemble-tool-pool.js';
+export { ToolPool } from './assembly/tool-pool.js';
+export { ToolRegistry } from './assembly/tool-registry.js';
 export {
   ToolDefinitionError,
   ToolExecutionError,
@@ -43,19 +43,19 @@ export {
   ToolResultStore,
   ToolResultCleaner,
 } from './results/index.js';
-export { ToolExecutionState } from './execution/toolExecutionState.js';
+export { ToolExecutionState } from './execution/tool-execution-state.js';
 export type {
   ToolExecutionStateStore,
   ToolExecutionPrepareRecord,
   ToolExecutionRecord,
   ToolExecutionStatus,
-} from './execution/toolExecutionState.js';
+} from './execution/tool-execution-state.js';
 export * from './background/index.js';
 export {
   BuiltinTools,
   type BuiltinToolIdentity,
   type BuiltinToolVariant,
-} from './identity/builtinTools.js';
+} from './identity/builtin-tools.js';
 export {
   ASK_USER_TOOL_ID,
   disabledToolsSetting,
@@ -70,10 +70,10 @@ export type {
   AskUserQuestionSpec,
   AskUserRequiredEvent,
   PendingAskUserRequest,
-} from './interface/askUser.js';
+} from './interface/ask-user.js';
 export type {
   SubagentContextMode,
   SubagentResult,
   SubagentSpawnOptions,
   SubagentControl,
-} from './interface/subagentControl.js';
+} from './interface/subagent-control.js';

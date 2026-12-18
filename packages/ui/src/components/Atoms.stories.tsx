@@ -1,16 +1,16 @@
 
 import { useState } from 'react';
-import { Input }      from './Input.js';
-import { Card }       from './Card.js';
-import { Skeleton }   from './Skeleton.js';
-import { Spinner }    from './Spinner.js';
-import { Callout }    from './Callout.js';
-import { Badge }      from './Badge.js';
-import { Divider }    from './Divider.js';
-import { Switch }     from './Switch.js';
-import { Slider }     from './Slider.js';
-import { Tabs }       from './Tabs.js';
-import { ScrollArea } from './ScrollArea.js';
+import { Input }      from './input.js';
+import { Card }       from './card.js';
+import { Skeleton }   from './skeleton.js';
+import { Spinner }    from './spinner.js';
+import { Callout }    from './callout.js';
+import { Badge }      from './badge.js';
+import { Divider }    from './divider.js';
+import { Switch }     from './switch.js';
+import { Slider }     from './slider.js';
+import { Tabs }       from './tabs.js';
+import { ScrollArea } from './scroll-area.js';
 
 export default { title: 'Atoms / Simple' };
 

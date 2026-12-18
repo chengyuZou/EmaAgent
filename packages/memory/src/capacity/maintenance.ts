@@ -5,7 +5,7 @@ import { MEMORY_RELATIONSHIP_HISTORY_ACTIVE_DAYS } from './limits.js';
 import {
   acceptMemoryGitChanges,
   removeMemoryGitDiff,
-} from '../common/gitWorkspace.js';
+} from '../common/git-workspace.js';
 import { listExpiredRelationshipHistoryFiles } from '../relationship/lifecycle.js';
 
 export async function maintainWorkMemory(memoryDirectory: string): Promise<void> {

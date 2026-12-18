@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Textarea } from './Textarea.js';
-import { IconButton } from './IconButton.js';
+import { Textarea } from './textarea.js';
+import { IconButton } from './icon-button.js';
 
 export default { title: 'Atoms / Textarea' };
 

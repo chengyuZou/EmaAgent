@@ -1,27 +1,27 @@
-export { McpServerManager }          from './serverManager.js';
+export { McpServerManager }          from './server-manager.js';
 export type { McpEvent } from './events.js';
 export { McpServerStore }            from './store.js';
 export type { McpServerSummaryRecord } from './store.js';
-export { McpOAuthService }           from './auth/oauthService.js';
-export type { StartOAuthOptions }    from './auth/oauthService.js';
+export { McpOAuthService }           from './auth/oauth-service.js';
+export type { StartOAuthOptions }    from './auth/oauth-service.js';
 export type {
   McpOAuthLoginResult,
   McpOAuthState,
   McpOAuthStatus,
 } from './auth/types.js';
-export { parseImportedMcpServers }   from './configImport.js';
-export type { ImportedServer }       from './configImport.js';
+export { parseImportedMcpServers }   from './config-import.js';
+export type { ImportedServer }       from './config-import.js';
 export { projectMcpToolOutput }      from './tools/execution.js';
 export type { McpToolOutput }        from './tools/execution.js';
-export { McpMarketService } from './market/marketService.js';
-export { McpMarketStore } from './market/marketStore.js';
-export { OfficialRegistryAdapter } from './market/officialRegistryAdapter.js';
+export { McpMarketService } from './market/market-service.js';
+export { McpMarketStore } from './market/market-store.js';
+export { OfficialRegistryAdapter } from './market/official-registry-adapter.js';
 export { MCP_MARKET_SOURCES } from './market/types.js';
-export { McpLocalCommandEnvironment, MCP_LOCAL_COMMANDS } from './localCommandEnvironment.js';
+export { McpLocalCommandEnvironment, MCP_LOCAL_COMMANDS } from './local-command-environment.js';
 export type {
   McpLocalCommand,
   McpLocalCommandInspection,
-} from './localCommandEnvironment.js';
+} from './local-command-environment.js';
 export type {
   McpMarketCatalog,
   McpMarketCatalogPage,

@@ -23,7 +23,7 @@ import {
 import {
   MAX_MCP_TOOL_SCHEMA_BYTES,
   assertMcpToolSchemaLimits,
-} from './tools/toolSchemaLimits.js';
+} from './tools/tool-schema-limits.js';
 
 /** 不携带 tools_cache 明细的配置摘要, 用于列表查询时避免把大量 Schema 文本读入内存. */
 export interface McpServerSummaryRecord {

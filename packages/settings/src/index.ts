@@ -1,8 +1,8 @@
-export { SettingsStore } from './settingsStore.js';
+export { SettingsStore } from './settings-store.js';
 export type {
   SettingsRepository,
   SettingsStoreOptions,
-} from './settingsStore.js';
+} from './settings-store.js';
 export {
   InvalidSettingGroupValueError,
   InvalidSettingValueError,

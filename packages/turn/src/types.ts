@@ -2,7 +2,7 @@ import type { TurnStatus } from '@ema-agent/session';
 import type { AttachmentBlock } from '@ema-agent/session';
 import type { TurnFailureCode } from './errors.js';
 import type { TurnStreamEvent } from './events.js';
-import type { QueueMessage } from './messageQueue/queueTypes.js';
+import type { QueueMessage } from './message-queue/queue-types.js';
 
 /**
  * userMessage 来自用户主动输入, sessionContinuation 承载内部完成通知或 Goal 续接.

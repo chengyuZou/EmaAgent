@@ -1,16 +1,16 @@
-export { AttachmentStore } from './attachmentStore.js';
+export { AttachmentStore } from './attachment-store.js';
 export type { AttachmentEvent } from './events.js';
-export type { AttachmentStoreDeps, AttachmentSweepReport } from './attachmentStore.js';
-export { ImageStore } from './imageStore.js';
-export type { SavedImage } from './imageStore.js';
-export { PastedTextStore } from './pasteStore.js';
-export type { SavedPastedText } from './pasteStore.js';
-export { VisionDescriptionCache } from './visionCache.js';
+export type { AttachmentStoreDeps, AttachmentSweepReport } from './attachment-store.js';
+export { ImageStore } from './image-store.js';
+export type { SavedImage } from './image-store.js';
+export { PastedTextStore } from './paste-store.js';
+export type { SavedPastedText } from './paste-store.js';
+export { VisionDescriptionCache } from './vision-cache.js';
 export type {
   VisionDescriptionProducer,
   VisionDescriptionCacheSweepOptions,
   VisionDescriptionCacheSweepReport,
-} from './visionCache.js';
+} from './vision-cache.js';
 export { isLLMImagePath, mimeForPath } from './types.js';
 export type { StoreSweepReport } from './types.js';
 export {

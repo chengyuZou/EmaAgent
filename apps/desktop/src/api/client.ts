@@ -1,6 +1,6 @@
 import { hc, type ClientResponse } from 'hono/client';
 import type { AppType } from '@ema-agent/server/routes';
-import { tauriBridge } from '../lib/tauri/tauriBridge.js';
+import { tauriBridge } from '../lib/tauri/tauri-bridge.js';
 
 
 export interface ServerClient {

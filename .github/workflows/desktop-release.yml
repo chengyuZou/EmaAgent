@@ -8,7 +8,7 @@ on:
       - 'apps/server/**'
       - 'apps/computer-use/**'
       - 'apps/desktop/**'
-      - 'src/**'
+      - 'packages/**'
       - 'package.json'
       - 'pnpm-lock.yaml'
       - 'pnpm-workspace.yaml'

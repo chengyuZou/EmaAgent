@@ -2,8 +2,8 @@ import { act } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { Markdown } from '../src/components/Markdown.js';
-import { TooltipProvider } from '../src/components/Tooltip.js';
+import { Markdown } from '../src/components/markdown.js';
+import { TooltipProvider } from '../src/components/tooltip.js';
 
 const drawing = vi.hoisted(() => ({
   render: vi.fn(),
@@ -13,7 +13,7 @@ const drawing = vi.hoisted(() => ({
   },
 }));
 
-vi.mock('../src/components/mermaidRender.js', () => ({
+vi.mock('../src/components/mermaid-render.js', () => ({
   renderMermaid: drawing.render,
   readMermaidAppearance: () => drawing.appearance,
 }));

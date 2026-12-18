@@ -1,4 +1,4 @@
-export { createTTSCall, createTTSVoiceRegistrar } from './textToSpeech.js';
+export { createTTSCall, createTTSVoiceRegistrar } from './text-to-speech.js';
 export { isTTSError, TTSError } from './errors.js';
 export type { TTSErrorCode } from './errors.js';
 export type {

@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 
 import { tasksApi, type TaskItem } from '../api/tasks.js';
-import type { AppEvent } from '@ema-agent/server/application/appEvents.js';
+import type { AppEvent } from '@ema-agent/server/application/app-events.js';
 
 interface TaskStoreState {
   tasksBySession: Map<string, Map<string, TaskItem>>;

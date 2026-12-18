@@ -8,23 +8,23 @@ export {
   bashCopyText,
   bashResultText,
   bashTitle,
-} from './tools/BashTool/UI.js';
-export type { BashCallStatus, BashCallViewProps } from './tools/BashTool/UI.js';
+} from './tools/bash-tool/ui.js';
+export type { BashCallStatus, BashCallViewProps } from './tools/bash-tool/ui.js';
 export {
   PowerShellCallView,
   powerShellCopyText,
   powerShellTitle,
-} from './tools/PowerShellTool/UI.js';
-export { FileReadArgsView, FileReadResultView, fileReadTitle, fileReadResultCopyText, fileReadResultSummary } from './tools/FileReadTool/UI.js';
-export { CaptureResultView, captureTitle, captureResultCopyText } from './tools/CaptureTool/UI.js';
-export { ObserveWindowResultView } from './tools/ObserveWindowTool/UI.js';
+} from './tools/power-shell-tool/ui.js';
+export { FileReadArgsView, FileReadResultView, fileReadTitle, fileReadResultCopyText, fileReadResultSummary } from './tools/file-read-tool/ui.js';
+export { CaptureResultView, captureTitle, captureResultCopyText } from './tools/capture-tool/ui.js';
+export { ObserveWindowResultView } from './tools/observe-window-tool/ui.js';
 export {
   asFileEditResult,
   FileEditArgsView,
   FileEditResultView,
   fileEditCopyText,
   fileEditTitle,
-} from './tools/FileEditTool/UI.js';
+} from './tools/file-edit-tool/ui.js';
 export {
   asFileWriteResult,
   FileWriteArgsView,
@@ -32,23 +32,23 @@ export {
   fileWriteTitle,
   fileWriteResultCopyText,
   fileWriteResultSummary,
-} from './tools/FileWriteTool/UI.js';
-export { GlobArgsView, GlobResultView, globTitle, globResultCopyText } from './tools/GlobTool/UI.js';
-export { GrepArgsView, GrepResultView, grepTitle, grepResultCopyText } from './tools/GrepTool/UI.js';
-export { AskUserResultView, askUserResultCopyText } from './tools/AskUserTool/UI.js';
-export { SkillArgsView, SkillResultView, asSkillToolResult, skillResultCopyText } from './tools/SkillTool/UI.js';
-export { SubagentResultView, subagentResultCopyText } from './tools/SubagentTool/UI.js';
+} from './tools/file-write-tool/ui.js';
+export { GlobArgsView, GlobResultView, globTitle, globResultCopyText } from './tools/glob-tool/ui.js';
+export { GrepArgsView, GrepResultView, grepTitle, grepResultCopyText } from './tools/grep-tool/ui.js';
+export { AskUserResultView, askUserResultCopyText } from './tools/ask-user-tool/ui.js';
+export { SkillArgsView, SkillResultView, asSkillToolResult, skillResultCopyText } from './tools/skill-tool/ui.js';
+export { SubagentResultView, subagentResultCopyText } from './tools/subagent-tool/ui.js';
 export {
   WebSearchArgsView,
   WebSearchProgressView,
   WebSearchResultView,
   webSearchTitle,
   webSearchResultCopyText,
-} from './tools/WebSearchTool/UI.js';
-export { WebFetchArgsView, WebFetchResultView, webFetchTitle, webFetchResultCopyText } from './tools/WebFetchTool/UI.js';
+} from './tools/web-search-tool/ui.js';
+export { WebFetchArgsView, WebFetchResultView, webFetchTitle, webFetchResultCopyText } from './tools/web-fetch-tool/ui.js';
 export {
   NarrativeSearchResultView,
   narrativeSearchResultCopyText,
-} from './tools/NarrativeSearchTool/UI.js';
-export { TodoWriteActivitySummary, TodoWriteArgsView } from './tools/TodoWriteTool/UI.js';
-export { patchToUnifiedText } from './tools/FileEditTool/patch.js';
+} from './tools/narrative-search-tool/ui.js';
+export { TodoWriteActivitySummary, TodoWriteArgsView } from './tools/todo-write-tool/ui.js';
+export { patchToUnifiedText } from './tools/file-edit-tool/patch.js';

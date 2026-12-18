@@ -1,4 +1,4 @@
-import { findRepoRoot } from './repoDetection.js';
+import { findRepoRoot } from './repo-detection.js';
 import { toGitQueryFailure } from './errors.js';
 import { queryBranch } from './queries/branch.js';
 import { queryBranches } from './queries/branches.js';

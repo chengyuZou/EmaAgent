@@ -1,5 +1,5 @@
-import { Button } from './Button.js';
-import type { ButtonVariant, ButtonSize, ButtonShape } from './Button.js';
+import { Button } from './button.js';
+import type { ButtonVariant, ButtonSize, ButtonShape } from './button.js';
 
 export default {
   title: 'Atoms / Button',

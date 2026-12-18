@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { isInternalEnvironmentVariable } from '@ema-agent/sandbox/commandEnvironment';
-import { MCP_SERVER_NAME_RE, sanitizeMcpServerName } from './serverName.js';
-import { MAX_MCP_TOOLS_PER_SERVER } from './tools/toolSchemaLimits.js';
+import { MCP_SERVER_NAME_RE, sanitizeMcpServerName } from './server-name.js';
+import { MAX_MCP_TOOLS_PER_SERVER } from './tools/tool-schema-limits.js';
 
 export { MCP_SERVER_NAME_RE, sanitizeMcpServerName };
 

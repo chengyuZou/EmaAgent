@@ -1,8 +1,8 @@
 import { permissionAskTimeoutSetting, eventDisplaySetting } from '@ema-agent/server/settings';
 import { create } from 'zustand';
-import type { AppEvent } from '@ema-agent/server/application/appEvents.js';
+import type { AppEvent } from '@ema-agent/server/application/app-events.js';
 import { settingsApi, type EventDisplayTable } from '../api/settings.js';
-import { tauriBridge } from '../lib/tauri/tauriBridge.js';
+import { tauriBridge } from '../lib/tauri/tauri-bridge.js';
 import type { DesktopSettingsPayload } from '../lib/tauri/types.js';
 
 /** 单个事件类型的展示配置(生效表 = 默认表 + 用户覆盖合并). */

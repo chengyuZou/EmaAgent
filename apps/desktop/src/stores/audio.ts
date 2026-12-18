@@ -1,10 +1,10 @@
 import { useEffect } from 'react';
 import { create } from 'zustand';
 import type { SpeechAudioIdentity, SpeechGenerationEvent } from '@ema-agent/speech';
-import type { AppEvent } from '@ema-agent/server/application/appEvents.js';
+import type { AppEvent } from '@ema-agent/server/application/app-events.js';
 import { turnsApi, type TurnAudioRecords } from '../api/turns.js';
 import { audioApi } from '../api/audio.js';
-import { openSpeechSocket, type SpeechSocketHandle } from '../api/speechWebSocket.js';
+import { openSpeechSocket, type SpeechSocketHandle } from '../api/speech-web-socket.js';
 import { showToast } from '../lib/notifications/toast.js';
 
 /** 描述一个正在生成的音频的状态 */

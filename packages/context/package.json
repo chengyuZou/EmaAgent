@@ -4,7 +4,10 @@
   "private": true,
   "type": "module",
   "exports": {
-    "./settings": { "types": "./dist/mediaSettings.d.ts", "import": "./dist/mediaSettings.js" },
+    "./settings": {
+      "types": "./dist/media-settings.d.ts",
+      "import": "./dist/media-settings.js"
+    },
     ".": {
       "import": "./dist/index.js",
       "types": "./dist/index.d.ts"
@@ -12,7 +15,9 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "rimraf dist && tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",

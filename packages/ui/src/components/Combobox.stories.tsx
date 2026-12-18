@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Combobox } from './Combobox.js';
-import type { ComboboxOption } from './Combobox.js';
+import { Combobox } from './combobox.js';
+import type { ComboboxOption } from './combobox.js';
 
 export default { title: 'Atoms / Combobox' };
 

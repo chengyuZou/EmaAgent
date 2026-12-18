@@ -9,13 +9,16 @@
       "types": "./dist/index.d.ts"
     },
     "./isWitchTrialCharacter": {
-      "import": "./dist/isWitchTrialCharacter.js",
-      "types": "./dist/isWitchTrialCharacter.d.ts"
+      "import": "./dist/is-witch-trial-character.js",
+      "types": "./dist/is-witch-trial-character.d.ts"
     }
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist", "LICENSE.lightrag"],
+  "files": [
+    "dist",
+    "license.lightrag"
+  ],
   "scripts": {
     "build": "rimraf dist && tsc -p tsconfig.json",
     "dev": "tsc -p tsconfig.json --watch",

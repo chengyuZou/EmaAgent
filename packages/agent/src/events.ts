@@ -9,7 +9,7 @@ import type {
 } from '@ema-agent/llm';
 import type { ToolResult } from '@ema-agent/tools';
 import type { SubagentMessage, SubagentRun } from './subagents/types.js';
-import type { AgentLoopState } from './agentLoopState.js';
+import type { AgentLoopState } from './agent-loop-state.js';
 
 export type AgentLoopEvent =
   | {

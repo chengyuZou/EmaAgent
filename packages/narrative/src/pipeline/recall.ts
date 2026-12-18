@@ -15,7 +15,7 @@ import type {
   NarrativeRecallResult,
   NarrativeTimelineFailure,
 } from '../types.js';
-import { selectChunksWithinBudget } from './chunkBudget.js';
+import { selectChunksWithinBudget } from './chunk-budget.js';
 import {
   EMBEDDING_DIM,
   MAX_CHUNK_CHARACTERS,

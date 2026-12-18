@@ -14,8 +14,8 @@ import type {
   CharacterVoiceSamplePatch,
   ImportCharacterVoiceSampleInput,
 } from './types.js';
-import { validateVoiceSampleFile } from './voiceSampleValidator.js';
-import { exportVoiceFile, importVoiceFile } from './voiceFiles.js';
+import { validateVoiceSampleFile } from './voice-sample-validator.js';
+import { exportVoiceFile, importVoiceFile } from './voice-files.js';
 
 
 function fromRow(row: CharacterVoiceSampleRow): CharacterVoiceSample {

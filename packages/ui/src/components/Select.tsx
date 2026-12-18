@@ -1,7 +1,7 @@
 import * as RadixSelect from '@radix-ui/react-select';
 import type { AriaAttributes, ReactNode } from 'react';
 import { cn } from '../utils/cn.js';
-import { overlayItemCn } from './overlayItem.js';
+import { overlayItemCn } from './overlay-item.js';
 
 export interface SelectOption {
   value:     string;

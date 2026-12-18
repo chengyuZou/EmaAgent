@@ -1,4 +1,4 @@
 export {
   ToolResultStore,
-} from './toolResultStore.js';
-export { ToolResultCleaner } from './toolResultCleaner.js';
+} from './tool-result-store.js';
+export { ToolResultCleaner } from './tool-result-cleaner.js';

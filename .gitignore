@@ -31,7 +31,7 @@ Thumbs.db
 *.js
 *.js.map
 *.d.ts
-!/packages/builtin-tools/src/styleImports.d.ts
+!/packages/builtin-tools/src/style-imports.d.ts
 !/packages/live2d-react/src/cubism-core.d.ts
 !/apps/desktop/src/vite-env.d.ts
 *.d.ts.map

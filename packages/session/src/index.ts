@@ -8,8 +8,8 @@ export {
   SessionBusyError,
   SessionWorkBlockedError,
 } from './errors.js';
-export { SessionRunningRegistry } from './sessionRunningRegistry.js';
-export type { SessionRunning } from './sessionRunningRegistry.js';
+export { SessionRunningRegistry } from './session-running-registry.js';
+export type { SessionRunning } from './session-running-registry.js';
 export { parseMessageBlocksJson } from './message.js';
 export type {
   Session,

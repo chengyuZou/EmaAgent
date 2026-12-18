@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect, useCallback, useId } from 'react';
 import { cn } from '../utils/cn.js';
-import { Popover } from './Popover.js';
+import { Popover } from './popover.js';
 
 export interface ComboboxOption {
   value:    string;

@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Field } from './Field.js';
-import { Input } from './Input.js';
-import { Textarea } from './Textarea.js';
-import { Select } from './Select.js';
+import { Field } from './field.js';
+import { Input } from './input.js';
+import { Textarea } from './textarea.js';
+import { Select } from './select.js';
 
 export default { title: 'Atoms / Field' };
 

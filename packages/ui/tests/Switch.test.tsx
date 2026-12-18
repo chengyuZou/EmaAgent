@@ -2,8 +2,8 @@ import { readFileSync } from 'node:fs';
 import { act, createRef } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { Switch } from '../src/components/Switch.js';
-import { Tooltip, TooltipProvider } from '../src/components/Tooltip.js';
+import { Switch } from '../src/components/switch.js';
+import { Tooltip, TooltipProvider } from '../src/components/tooltip.js';
 
 let container: HTMLDivElement;
 let root: Root;

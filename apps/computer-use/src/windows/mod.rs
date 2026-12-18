@@ -1,14 +1,13 @@
 mod accessibility;
 mod capture;
 mod input;
-#[path = "inputMonitor.rs"]
 mod input_monitor;
 mod observation;
 mod overlay;
 mod windows;
 
 #[cfg(test)]
-#[path = "../../tests/nativeDesktop.rs"]
+#[path = "../../tests/native_desktop.rs"]
 mod tests;
 
 use std::collections::HashSet;

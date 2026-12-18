@@ -1,5 +1,5 @@
 import BetterSqlite3 from 'better-sqlite3';
-import { MigrationsRunner, type DatabaseKind } from './migrationsRunner.js';
+import { MigrationsRunner, type DatabaseKind } from './migrations-runner.js';
 import { extractMessageSearchText, tokenizeMessageSearchText } from '../search/message-search.js';
 
 export type SqliteDb = BetterSqlite3.Database;

@@ -1,3 +1,3 @@
-export { VishotCapture, type VishotCaptureDeps } from './vishotCapture.js';
-export { captureScreen } from './captureScreen.js';
+export { VishotCapture, type VishotCaptureDeps } from './vishot-capture.js';
+export { captureScreen } from './capture-screen.js';
 export { vishotCaptureEnabledSetting, vishotCaptureIntervalSecondsSetting } from './settings.js';

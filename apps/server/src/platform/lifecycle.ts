@@ -12,7 +12,7 @@ import {
 import { createRoutes } from '../routes/index.js';
 import { acquireLock } from './lockfile.js';
 import { dataDirPath, ensureDataDirLayout } from './paths.js';
-import { HTTP_SERVER_TIMEOUTS } from './requestBudget.js';
+import { HTTP_SERVER_TIMEOUTS } from './request-budget.js';
 
 export interface ServerLifecycle {
   /** 实际监听端口(宿主经 stdout 控制消息读取). */

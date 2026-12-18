@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { McpUnsupportedTransportError } from '../src/errors.js';
-import { parseImportedMcpServers } from '../src/configImport.js';
+import { parseImportedMcpServers } from '../src/config-import.js';
 
 describe('MCP 配置导入', () => {
   it('吃 mcpServers 包装(Claude Desktop / mcp.so / ModelScope stdio 片段)', () => {
